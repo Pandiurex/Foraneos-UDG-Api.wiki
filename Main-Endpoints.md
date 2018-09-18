@@ -1,6 +1,7 @@
 # Users
-## Get (one)
 
+## Get (one)
+```javascript
 path = /users/:userId
 
 input = {}
@@ -16,9 +17,10 @@ output = {
   gender:{char},
   tel:{integer}
 }
+```
 
 ## Get (all)
-
+```javascript
 path = /users
 
 input = {}
@@ -34,9 +36,10 @@ output = [{
   gender:{char},
   tel:{integer}
 }]
+```
 
 ## Post
-
+```javascript
 path = /location
 
 input = {
@@ -51,9 +54,10 @@ input = {
 }
 
 output = {}
+```
 
 ## Delete
-
+```javascript
 path = /users/:userId
 
 input = {
@@ -61,9 +65,9 @@ input = {
 }
 
 output = {}
-
+```
 ## Patch
-
+```javascript
 path = /users
 
 input = {
@@ -77,10 +81,12 @@ input = {
 }
 
 output = {}
+```
 
 # Locations
-## Get (one)
 
+## Get (one)
+```javascript
 path = locations/:locationId
 
 input = {}
@@ -95,9 +101,10 @@ output = {
   streetAcross1:{string},
   streetAcross2:{string}
 }
+```
 
 ## Get (all)
-
+```javascript
 path = /locations
 
 input = {}
@@ -112,9 +119,10 @@ output = {
   streetAcross1:{string},
   streetAcross2:{string}
 }
+```
 
 ## Post
-
+```javascript
 path = /locations
 
 input = {
@@ -128,9 +136,10 @@ input = {
 }
 
 output = {}
+```
 
 ## Delete
-
+```javascript
 path = /locations/:locationId
 
 input = {
@@ -138,9 +147,10 @@ input = {
 }
 
 output = {}
+```
 
 ## Patch
-
+```javascript
 path = /locations
 
 input = {
@@ -153,10 +163,12 @@ input = {
 }
 
 output = {}
+```
 
 # Rates
-## Get (one)
 
+## Get (one)
+```javascript
 path = /locations/:locationId/rates/:rateId
 
 input = {}
@@ -174,9 +186,10 @@ output = {
   cost-Benefit:{integer},
   comment:{string}
 }
+```
 
 ## Get (all)
-
+```javascript
 path = /locations/:locationId/rates
 
 input = {}
@@ -194,9 +207,10 @@ output = [{
   cost-Benefit:{integer},
   comment:{string}
 }]
+```
 
 ## Delete
-
+```javascript
 path = /locations/:locationId/rates/:rateId
 
 input = {
@@ -204,9 +218,10 @@ input = {
 }
 
 output = {}
+```
 
 ## Post
-
+```javascript
 path = /locations/:locationId/rates
 
 input = {
@@ -224,9 +239,10 @@ input = {
 }
 
 output = {}
+```
 
 ## Patch
-
+```javascript
 path = /locations/:locationId/rates
 
 input = {
@@ -243,10 +259,12 @@ input = {
 }
 
 output = {}
+```
 
 # Chat
-## Get (one)
 
+## Get (one)
+```javascript
 path = /locations/:locationId/chats/:chatId
 
 input = {}
@@ -257,9 +275,10 @@ output = {
   userDestId:{integer},
   userOriId:{integer}
 }
+```
 
 ## Get (all)
-
+```javascript
 path = /locations/:locationId/chats
 
 input = {}
@@ -270,9 +289,10 @@ output = [{
   userDestId:{integer},
   userOriId:{integer}
 }]
+```
 
 ## Post
-
+```javascript
 path = /locations/:locationId/chats
 
 input = {
@@ -283,9 +303,10 @@ input = {
 }
 
 output = {}
+```
 
 ## Delete
-
+```javascript
 path = /locations/:locationId/chats/:chatId
 
 input = {
@@ -293,9 +314,10 @@ input = {
 }
 
 output = {}
+```
 
 ## Patch
-
+```javascript
 path = /locations/:locationId/chats
 
 input = {
@@ -305,10 +327,12 @@ input = {
 }
 
 output = {}
+```
 
 # Messages
-## Get (one)
 
+## Get (one)
+```javascript
 path = /locations/:locationId/chats/:chatId/messages/:mesaggeId
 
 input = {}
@@ -319,9 +343,10 @@ output = {
   message:{string},
   date:{date}
 }
+```
 
 ## Get (all)
-
+```javascript
 path = /locations/:locationId/chats/:chatId/messages
 
 input = {}
@@ -332,9 +357,10 @@ output = [{
   message:{string},
   date:{date}
 }]
+```
 
 ## Post
-
+```javascript
 path = /locations/:locationId/chats/:chatId/messages
 
 input = {
@@ -344,9 +370,10 @@ input = {
 }
 
 output = {}
+```
 
 ## Delete
-
+```javascript
 path = /locations/:locationId/chats/:chatId/messages/:mesaggeId
 
 input = {
@@ -354,9 +381,10 @@ input = {
 }
 
 output = {}
+```
 
 ## Patch
-
+```javascript
 path = /locations/:locationId/chats/:chatId/messages
 
 input = {
@@ -366,3 +394,4 @@ input = {
 }
 
 output = {}
+```
