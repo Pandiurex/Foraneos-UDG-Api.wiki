@@ -2,3 +2,4 @@
 * [Users](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Users)
 * [Locations](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Locations)
 * [Rates](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Rates)
+* [Chat](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Chat)
