@@ -47,7 +47,8 @@ input = {
   col:{string},
   numExt:{integer},
   streetAcross1:{string},
-  streetAcross2:{string}
+  streetAcross2:{string},
+  tel:{integer}
 }
 
 output = {}
