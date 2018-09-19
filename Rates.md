@@ -42,17 +42,6 @@ output = [{
 }]
 ```
 
-## Delete
-```javascript
-path = /locations/:locationId/rates/:rateId
-
-input = {
-  id:{integer}
-}
-
-output = {}
-```
-
 ## Post
 ```javascript
 path = /locations/:locationId/rates
@@ -69,6 +58,17 @@ input = {
   localizationRate:{integer},
   cost-Benefit:{integer},
   comment:{string}
+}
+
+output = {}
+```
+
+## Delete
+```javascript
+path = /locations/:locationId/rates/:rateId
+
+input = {
+  id:{integer}
 }
 
 output = {}
