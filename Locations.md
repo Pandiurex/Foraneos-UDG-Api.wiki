@@ -1,5 +1,3 @@
-# Locations
-
 ## Get (one)
 ```javascript
 path = locations/:locationId
