@@ -1,5 +1,3 @@
-# Chat
-
 ## Get (one)
 ```javascript
 path = /locations/:locationId/chats/:chatId
