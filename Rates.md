@@ -1,5 +1,3 @@
-# Rates
-
 ## Get (one)
 ```javascript
 path = /locations/:locationId/rates/:rateId
