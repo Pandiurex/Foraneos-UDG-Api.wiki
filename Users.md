@@ -1,5 +1,3 @@
-# Users
-
 ## Get (one)
 ```javascript
 path = /users/:userId
