@@ -5,10 +5,10 @@ path = /locations/:locationId/chats/:chatId/messages/:mesaggeId
 input = {}
 
 output = {
-  id:{integer},
-  userOriId:{integer},
-  message:{string},
-  date:{date}
+  "id": integer,
+  "userOriId": integer,
+  "message": string,
+  "date": date
 }
 ```
 
@@ -19,10 +19,10 @@ path = /locations/:locationId/chats/:chatId/messages
 input = {}
 
 output = [{
-  id:{integer},
-  userOriId:{integer},
-  message:{string},
-  date:{date}
+  "id": integer,
+  "userOriId": integer,
+  "message": string,
+  "date": date
 }]
 ```
 
@@ -31,9 +31,9 @@ output = [{
 path = /locations/:locationId/chats/:chatId/messages
 
 input = {
-  userOriId:{integer},
-  message:{string},
-  date:{date}
+  "userOriId": integer,
+  "message": string,
+  "date": date
 }
 
 output = {}
@@ -44,7 +44,7 @@ output = {}
 path = /locations/:locationId/chats/:chatId/messages/:mesaggeId
 
 input = {
-  id:{integer}
+  "id": integer
 }
 
 output = {}
@@ -55,9 +55,9 @@ output = {}
 path = /locations/:locationId/chats/:chatId/messages
 
 input = {
-  userOriId:{integer}
-  message:{string}
-  date:{date}
+  "userOriId": integer
+  "message": string
+  "date": date
 }
 
 output = {}
