@@ -18,12 +18,15 @@ path = /locations/:locationId/chats/:chatId/messages
 
 input = {}
 
-output = [{
-  "id": integer,
+output = 
+[
+ {
+   "id": integer,
   "userOriId": integer,
   "message": string,
   "date": date
-}]
+ }
+]
 ```
 
 ## Post
