@@ -6,3 +6,4 @@
 * [Rates](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Rates)
 * [Chat](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Chat)
 * [Messages](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Messages)
+* [Email](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Email)
