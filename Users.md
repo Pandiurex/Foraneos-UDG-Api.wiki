@@ -35,6 +35,25 @@ output = [{
   tel:{integer}
 }]
 ```
+## Post
+```javascript
+path = /users
+
+input = {
+id:{integer},
+  username:{string},
+  firstName:{string},
+  lastName:{string},
+  email:{string},
+  password:{string},
+  profileImg:{img},
+  gender:{char},
+  tel:{integer}
+}
+
+output = {}
+```
+
 ## Delete
 ```javascript
 path = /users/:userId
