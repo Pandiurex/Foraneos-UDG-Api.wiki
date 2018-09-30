@@ -16,7 +16,7 @@ output = {
   "localizationRate": number,
   "costBenefictRate": number,
   "usefulCounter": number,
-  "userName": string
+  "userFullname": string
 }
 ```
 
@@ -30,7 +30,7 @@ input = {
 output = [
   {
     "id": number,
-    "userId": number,  // Usuario que comento
+    "userId": number,
     "locationId": number,
     "commentTitle": string,
     "comment": string,
@@ -40,7 +40,7 @@ output = [
     "localizationRate": number,
     "costBenefictRate": number,
     "usefulCounter": number,
-    "userName": string
+    "userFullname": string
   }
 ]
 
@@ -48,52 +48,79 @@ output = [
 
 ## Post
 ```javascript
-path = /locations/:locationId/rates
+path = /rates/:rateId
 
 input = {
-  id:{integer},
-  commentTitle:{string},
-  usefulCounter:{integer},
-  locationId:{integer},
-  date:{date},
-  userId{integer},
-  servicesRate:{integer},
-  seucirtyRate:{integer},
-  localizationRate:{integer},
-  cost-Benefit:{integer},
-  comment:{string}
+  "userId": number,
+  "locationId": number,
+  "commentTitle": string,
+  "comment": string,
+  "date": date,
+  "servicesRate": number,
+  "securityRate": number,
+  "localizationRate": number,
+  "costBenefictRate": number
 }
 
-output = {}
+output = {
+  "id": number,
+  "userId": number,
+  "locationId": number,
+  "commentTitle": string,
+  "comment": string,
+  "date": date,
+  "servicesRate": number,
+  "securityRate": number,
+  "localizationRate": number,
+  "costBenefictRate": number,
+  "usefulCounter": number,
+  "userFullname": string
+}
 ```
 
-## Delete
+## Delete  
 ```javascript
-path = /locations/:locationId/rates/:rateId
+// No sabemos si ponerlo, ya que no se eliminaran los mensajes
+path = /rates/:rateId
 
-input = {
-  id:{integer}
+input = {}
+
+output = {
+  "id": number,
+  "userId": number,
+  "locationId": number,
+  "commentTitle": string,
+  "comment": string,
+  "date": date,
+  "servicesRate": number,
+  "securityRate": number,
+  "localizationRate": number,
+  "costBenefictRate": number,
+  "usefulCounter": number,
+  "userFullname": string
 }
-
-output = {}
 ```
 
 ## Patch
 ```javascript
-path = /locations/:locationId/rates
+path = /rates/:rateId
 
 input = {
-  commentTitle:{string}
-  usefulCounter:{integer}
-  locationId:{integer}
-  date:{date}
-  userId{integer}
-  servicesRate:{integer}
-  seucirtyRate:{integer}
-  localizationRate:{integer}
-  cost-Benefit:{integer}
-  comment:{string}
+  "usefulCounter": number
 }
 
-output = {}
+output = {
+  "id": number,
+  "userId": number,
+  "locationId": number,
+  "commentTitle": string,
+  "comment": string,
+  "date": date,
+  "servicesRate": number,
+  "securityRate": number,
+  "localizationRate": number,
+  "costBenefictRate": number,
+  "usefulCounter": number,
+  "userFullname": string
+}
 ```
