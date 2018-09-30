@@ -1,5 +1,5 @@
 ## Get (one)
-```javascript
+```json
 path = locations/:locationId
 
 input = {}
