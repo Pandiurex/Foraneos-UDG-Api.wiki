@@ -1,33 +1,3 @@
-## Get (one)
-```javascript
-path = /emails/
-
-input = {}
-
-output = {
-  "id": number,
-  "mainEmailId": number,
-  "userType": number, 
-  "username": string,
-  "password": string,
-  "name": string,
-  "firstSurname": string,
-  "secondSurname": string,
-  "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
-  "birthYear": number,
-  "gender": boolean,
-  "mainEmail": string,
-  "secondaryEmails": [ 
-    {
-      "id": number,
-      "email": string
-    }
-  ]
-}
-```
-
 ## Get (all)
 ```javascript
 path = /emails
