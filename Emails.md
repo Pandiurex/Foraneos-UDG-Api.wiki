@@ -1,6 +1,6 @@
 ## Get (one)
 ```javascript
-path = /users/:userId
+path = /emails/
 
 input = {}
 
@@ -30,162 +30,76 @@ output = {
 
 ## Get (all)
 ```javascript
-path = /users
+path = /emails
 
-input = {}
+input = {
+  "userId": number
+}
 
 output = [
   {
     "id": number,
-    "mainEmailId": number,
-    "userType": number, 
-    "username": string,
-    "password": string,
-    "name": string,
-    "firstSurname": string,
-    "secondSurname": string,
-    "profileImage": image,
-    "birthDay": number,
-    "birthMonth": number,
-    "birthYear": number,
-    "gender": boolean,
-    "mainEmail": string
+    "userId": number,
+    "email": string
   }
 ]
 ```
+
 ## Post
 ```javascript
-path = /users
+path = /emails
 
 input = {
-  "userType": number, 
-  "username": string,
-  "password": string,
-  "name": string,
-  "firstSurname": string,
-  "secondSurname": string,
-  "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
-  "birthYear": number,
-  "gender": boolean,
-  "mainEmail": string
+  "userId": number,
+  "email": string
 }
 
-output = {}
+output = {
+  "id": number,
+  "userId": number,
+  "email": string
+}
 ```
 
 ## Delete
 ```javascript
-path = /users/:userId
+path = /emails/:emailId
 
 input = {}
 
 output = {
   "id": number,
-  "mainEmailId": number,
-  "userType": number, 
-  "username": string,
-  "password": string,
-  "name": string,
-  "firstSurname": string,
-  "secondSurname": string,
-  "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
-  "birthYear": number,
-  "gender": boolean,
-  "mainEmail": string,
-  "secondaryEmails": [ 
-    {
-      "id": number,
-      "email": string
-    }
-  ]
+  "userId": number,
+  "email": string
 }
 ```
+
 ## Put
 ```javascript
-put = /users/:userId
+put = /emails/:emailId
 
 input = {
-  "mainEmailId": number,
-  "userType": number, 
-  "username": string,
-  "password": string,
-  "name": string,
-  "firstSurname": string,
-  "secondSurname": string,
-  "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
-  "birthYear": number,
-  "gender": boolean
+  "email": string
 }
 
 output = {
   "id": number,
-  "mainEmailId": number,
-  "userType": number, 
-  "username": string,
-  "password": string,
-  "name": string,
-  "firstSurname": string,
-  "secondSurname": string,
-  "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
-  "birthYear": number,
-  "gender": boolean,
-  "mainEmail": string,
-  "secondaryEmails": [ 
-    {
-      "id": number,
-      "email": string
-    }
-  ]
+  "userId": number,
+  "email": string
 }
 ```
 
 ## Patch
 ```javascript
-path = /users/:userId
+put = /emails/:emailId
 
 input = {
-  "mainEmailId": number,
-  "userType": number, 
-  "username": string,
-  "password": string,
-  "name": string,
-  "firstSurname": string,
-  "secondSurname": string,
-  "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
-  "birthYear": number,
-  "gender": boolean
+  "email": string
 }
 
 output = {
   "id": number,
-  "mainEmailId": number,
-  "userType": number, 
-  "username": string,
-  "password": string,
-  "name": string,
-  "firstSurname": string,
-  "secondSurname": string,
-  "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
-  "birthYear": number,
-  "gender": boolean,
-  "mainEmail": string,
-  "secondaryEmails": [ 
-    {
-      "id": number,
-      "email": string
-    }
-  ]
+  "userId": number,
+  "email": string
 }
 ```
