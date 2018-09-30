@@ -5,20 +5,20 @@ path = /users/:userId
 input = {}
 
 output = {
-  "id": integer,
-  "mainEmailId": integer,
-  "mainEmail": string,
-  "secondaryEmail": [string,string...],
-  "userType": integer, 
+  "id": number,
+  "mainEmailId": number,
+  "userType": number, 
   "username": string,
   "password": string,
   "firstSurname": string,
   "secondSurname": string,
-  "profileImage": buffer,
-  "birthDay": integer,
-  "birthMonth": integer,
-  "birthYear": integer,
+  "profileImage": image,
+  "birthDay": number,
+  "birthMonth": number,
+  "birthYear": number,
   "gender": boolean
+  "mainEmail": string,
+  "secondaryEmails": [ string ]
 }
 ```
 
@@ -28,40 +28,40 @@ path = /users
 
 input = {}
 
-output = [{
-  "id": integer,
-  "mainEmailId": integer,
-  "mainEmail": string,
-  "userType": integer, 
-  "username": string,
-  "password": string,
-  "firstSurname": string,
-  "secondSurname": string,
-  "birthDay": integer,
-  "birthMonth": integer,
-  "birthYear": integer,
-  "gender": boolean
-}]
+output = [
+  {
+    "id": number,
+    "mainEmailId": number,
+    "userType": number, 
+    "username": string,
+    "password": string,
+    "firstSurname": string,
+    "secondSurname": string,
+    "profileImage": image,
+    "birthDay": number,
+    "birthMonth": number,
+    "birthYear": number,
+    "gender": boolean
+    "mainEmail": string
+  }
+]
 ```
 ## Post
 ```javascript
 path = /users
 
 input = {
-  "id": integer,
-  "mainEmailId": integer,
-  "mainEmail": string,
-  "secondaryEmail": [string,string...],
-  "userType": integer, 
+  "userType": number, 
   "username": string,
   "password": string,
   "firstSurname": string,
   "secondSurname": string,
-  "profileImage": buffer,
-  "birthDay": integer,
-  "birthMonth": integer,
-  "birthYear": integer,
+  "profileImage": image,
+  "birthDay": number,
+  "birthMonth": number,
+  "birthYear": number,
   "gender": boolean
+  "mainEmail": string
 }
 
 output = {}
@@ -71,30 +71,39 @@ output = {}
 ```javascript
 path = /users/:userId
 
-input = {
-  id:{integer}
-}
+input = {}
 
-output = {}
+output = {
+  "id": number,
+  "mainEmailId": number,
+  "userType": number, 
+  "username": string,
+  "password": string,
+  "firstSurname": string,
+  "secondSurname": string,
+  "profileImage": image,
+  "birthDay": number,
+  "birthMonth": number,
+  "birthYear": number,
+  "gender": boolean
+  "mainEmail": string
+}
 ```
 ## Put
 ```javascript
 put = /users/:userId
 
 input = {
-  "id": integer,
-  "mainEmailId": integer,
-  "mainEmail": string,
-  "secondaryEmail": [string,string...],
-  "userType": integer, 
+  "mainEmailId": number,
+  "userType": number, 
   "username": string,
   "password": string,
   "firstSurname": string,
   "secondSurname": string,
-  "profileImage": buffer,
-  "birthDay": integer,
-  "birthMonth": integer,
-  "birthYear": integer,
+  "profileImage": image,
+  "birthDay": number,
+  "birthMonth": number,
+  "birthYear": number,
   "gender": boolean
 }
 
@@ -106,19 +115,16 @@ output = {}
 path = /users/:userId
 
 input = {
-  "id": integer,
-  "mainEmailId": integer,
-  "mainEmail": string,
-  "secondaryEmail": [string,string...],
-  "userType": integer, 
+  "mainEmailId": number,
+  "userType": number, 
   "username": string,
   "password": string,
   "firstSurname": string,
   "secondSurname": string,
-  "profileImage": buffer,
-  "birthDay": integer,
-  "birthMonth": integer,
-  "birthYear": integer,
+  "profileImage": image,
+  "birthDay": number,
+  "birthMonth": number,
+  "birthYear": number,
   "gender": boolean
 }
 
