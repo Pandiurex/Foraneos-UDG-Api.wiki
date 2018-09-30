@@ -45,25 +45,27 @@ path = /locations
 
 input = {}
 
-output = {
-  "id": number,
-  "ownerUserId": number,
-  "active": boolean,
-  "lattitude": number,
-  "longitude": number,
-  "colony": string,
-  "numRooms": number,
-  "availableRooms": number,
-  "cost": number,
-  "images": [ image ]
-  "services": [
-    {
-      "description": string,
-      "iconRef": string
-    }
-  ],
-  "averageRate": number,
-}
+output = [
+  {
+    "id": number,
+    "ownerUserId": number,
+    "active": boolean,
+    "lattitude": number,
+    "longitude": number,
+    "colony": string,
+    "numRooms": number,
+    "availableRooms": number,
+    "cost": number,
+    "images": [ image ]
+    "services": [
+      {
+        "description": string,
+        "iconRef": string
+      }
+    ],
+    "averageRate": number,
+  }
+]
 ```
 
 ## Post
