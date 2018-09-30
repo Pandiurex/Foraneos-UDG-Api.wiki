@@ -23,19 +23,25 @@ output = {
   "restrictions": string,
   "cost": number,
   "numComplaints": number,
+  "avgRate": number,
+  "avgServicesRate": number,
+  "avgSecurityRate": number,
+  "avgLocalizationRate": number,
+  "avgCostBenefictRate": number,
   "ownerUserName": string,
-  "images": [ image ]
+  "images": [ 
+    {
+      "id": number,
+      "image": image
+    }
+  ],
   "services": [
     {
+      "id": number,
       "description": string,
       "iconRef": string
     }
   ]
-  "averageRate": number,
-  "servicesRate": number,
-  "securityRate": number,
-  "localizationRate": number,
-  "costBenefictRate": number
 }
 ```
 
@@ -56,14 +62,19 @@ output = [
     "numRooms": number,
     "availableRooms": number,
     "cost": number,
-    "images": [ image ]
+    "avgRate": number,
+    "avgServicesRate": number,
+    "avgSecurityRate": number,
+    "avgLocalizationRate": number,
+    "avgCostBenefictRate": number,
+    "image": image,
     "services": [
       {
+        "id": number,
         "description": string,
         "iconRef": string
       }
-    ],
-    "averageRate": number,
+    ]
   }
 ]
 ```
@@ -91,7 +102,45 @@ input = {
   "services": [ number ]
 }
 
-output = {}
+output = {
+  "id": number,
+  "ownerUserId": number,
+  "active": boolean,
+  "lattitude": number,
+  "longitude": number,
+  "street": string,
+  "colony": string,
+  "postalCode": number,
+  "streetAcross1": string,
+  "streetAcross2":string,
+  "extNum": number,
+  "intNum": number,
+  "numRooms": number,
+  "availableRooms": number,
+  "description": string,
+  "restrictions": string,
+  "cost": number,
+  "numComplaints": number,
+  "avgRate": number,
+  "avgServicesRate": number,
+  "avgSecurityRate": number,
+  "avgLocalizationRate": number,
+  "avgCostBenefictRate": number,
+  "ownerUserName": string,
+  "images": [ 
+    {
+      "id": number,
+      "image": image
+    }
+  ],
+  "services": [
+    {
+      "id": number,
+      "description": string,
+      "iconRef": string
+    }
+  ]
+}
 ```
 
 ## Delete
@@ -118,7 +167,26 @@ output = {
   "description": string,
   "restrictions": string,
   "cost": number,
-  "numComplaints": number
+  "numComplaints": number,
+  "avgRate": number,
+  "avgServicesRate": number,
+  "avgSecurityRate": number,
+  "avgLocalizationRate": number,
+  "avgCostBenefictRate": number,
+  "ownerUserName": string,
+  "images": [ 
+    {
+      "id": number,
+      "image": image
+    }
+  ],
+  "services": [
+    {
+      "id": number,
+      "description": string,
+      "iconRef": string
+    }
+  ]
 }
 ```
 
@@ -134,7 +202,45 @@ input = {
   "services": [ number ]
 }
 
-output = {}
+output = {
+  "id": number,
+  "ownerUserId": number,
+  "active": boolean,
+  "lattitude": number,
+  "longitude": number,
+  "street": string,
+  "colony": string,
+  "postalCode": number,
+  "streetAcross1": string,
+  "streetAcross2":string,
+  "extNum": number,
+  "intNum": number,
+  "numRooms": number,
+  "availableRooms": number,
+  "description": string,
+  "restrictions": string,
+  "cost": number,
+  "numComplaints": number,
+  "avgRate": number,
+  "avgServicesRate": number,
+  "avgSecurityRate": number,
+  "avgLocalizationRate": number,
+  "avgCostBenefictRate": number,
+  "ownerUserName": string,
+  "images": [ 
+    {
+      "id": number,
+      "image": image
+    }
+  ],
+  "services": [
+    {
+      "id": number,
+      "description": string,
+      "iconRef": string
+    }
+  ]
+}
 ```
 
 ## Patch
@@ -149,5 +255,43 @@ input = {
   "services": [ number ]
 }
 
-output = {}
+output = {
+  "id": number,
+  "ownerUserId": number,
+  "active": boolean,
+  "lattitude": number,
+  "longitude": number,
+  "street": string,
+  "colony": string,
+  "postalCode": number,
+  "streetAcross1": string,
+  "streetAcross2":string,
+  "extNum": number,
+  "intNum": number,
+  "numRooms": number,
+  "availableRooms": number,
+  "description": string,
+  "restrictions": string,
+  "cost": number,
+  "numComplaints": number,
+  "avgRate": number,
+  "avgServicesRate": number,
+  "avgSecurityRate": number,
+  "avgLocalizationRate": number,
+  "avgCostBenefictRate": number,
+  "ownerUserName": string,
+  "images": [ 
+    {
+      "id": number,
+      "image": image
+    }
+  ],
+  "services": [
+    {
+      "id": number,
+      "description": string,
+      "iconRef": string
+    }
+  ]
+}
 ```
