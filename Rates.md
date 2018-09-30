@@ -101,6 +101,30 @@ output = {
 }
 ```
 
+## Put
+```javascript
+path = /rates/:rateId
+
+input = {
+  "usefulCounter": number
+}
+
+output = {
+  "id": number,
+  "userId": number,
+  "locationId": number,
+  "commentTitle": string,
+  "comment": string,
+  "date": date,
+  "servicesRate": number,
+  "securityRate": number,
+  "localizationRate": number,
+  "costBenefictRate": number,
+  "usefulCounter": number,
+  "userFullname": string
+}
+```
+
 ## Patch
 ```javascript
 path = /rates/:rateId
