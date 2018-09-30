@@ -88,12 +88,7 @@ input = {
   "restrictions": string,
   "cost": number,
   "images": [ image ]
-  "services": [
-    {
-      "description": string,
-      "iconRef": string
-    }
-  ]
+  "services": [ number ]
 }
 
 output = {}
