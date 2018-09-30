@@ -107,7 +107,21 @@ input = {
   "gender": boolean
 }
 
-output = {}
+output = {
+  "id": number,
+  "mainEmailId": number,
+  "userType": number, 
+  "username": string,
+  "password": string,
+  "firstSurname": string,
+  "secondSurname": string,
+  "profileImage": image,
+  "birthDay": number,
+  "birthMonth": number,
+  "birthYear": number,
+  "gender": boolean
+  "mainEmail": string
+}
 ```
 
 ## Patch
@@ -128,5 +142,19 @@ input = {
   "gender": boolean
 }
 
-output = {}
+output = {
+  "id": number,
+  "mainEmailId": number,
+  "userType": number, 
+  "username": string,
+  "password": string,
+  "firstSurname": string,
+  "secondSurname": string,
+  "profileImage": image,
+  "birthDay": number,
+  "birthMonth": number,
+  "birthYear": number,
+  "gender": boolean
+  "mainEmail": string
+}
 ```
