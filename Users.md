@@ -19,7 +19,12 @@ output = {
   "birthYear": number,
   "gender": boolean,
   "mainEmail": string,
-  "secondaryEmails": [ string ]
+  "secondaryEmails": [ 
+    {
+      "id": number,
+      "email": string
+    }
+  ]
 }
 ```
 
@@ -91,7 +96,12 @@ output = {
   "birthYear": number,
   "gender": boolean,
   "mainEmail": string,
-  "secondaryEmails": [ string ]
+  "secondaryEmails": [ 
+    {
+      "id": number,
+      "email": string
+    }
+  ]
 }
 ```
 ## Put
@@ -128,7 +138,12 @@ output = {
   "birthYear": number,
   "gender": boolean,
   "mainEmail": string,
-  "secondaryEmails": [ string ]
+  "secondaryEmails": [ 
+    {
+      "id": number,
+      "email": string
+    }
+  ]
 }
 ```
 
@@ -166,6 +181,11 @@ output = {
   "birthYear": number,
   "gender": boolean,
   "mainEmail": string,
-  "secondaryEmails": [ string ]
+  "secondaryEmails": [ 
+    {
+      "id": number,
+      "email": string
+    }
+  ]
 }
 ```
