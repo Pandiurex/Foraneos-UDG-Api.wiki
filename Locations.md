@@ -28,7 +28,7 @@ output = {
   "avgSecurityRate": number,
   "avgLocalizationRate": number,
   "avgCostBenefictRate": number,
-  "ownerUserName": string,
+  "ownerFullname": string,
   "images": [ 
     {
       "id": number,
@@ -195,6 +195,7 @@ output = {
 path = /locations/:locationId
 
 input = {
+  "postalCode": number,
   "numRooms": number,
   "description": string,
   "restrictions": string,
