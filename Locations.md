@@ -71,7 +71,6 @@ output = {
 path = /locations
 
 input = {
-  "id": number,
   "ownerUserId": number,
   "lattitude": number,
   "longitude": number,
