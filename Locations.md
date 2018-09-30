@@ -7,7 +7,6 @@ input = {}
 output = {
   "id": number,
   "ownerUserId": number,
-  "ownerUserName": string,
   "active": boolean,
   "lattitude": number,
   "longitude": number,
@@ -24,6 +23,7 @@ output = {
   "restrictions": string,
   "cost": number,
   "numComplaints": number,
+  "ownerUserName": string,
   "images": [ image ]
   "services": [
     {
