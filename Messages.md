@@ -1,50 +1,61 @@
 ## Get (one)
 ```javascript
-path = /locations/:locationId/chats/:chatId/messages/:mesaggeId
+path = /message/:messageId
 
 input = {}
 
 output = {
-  "id": integer,
-  "userOriId": integer,
+  "id": number,
+  "senderUserId": number,
+  "receiverChatLocationId": string,
   "message": string,
-  "date": date
+  "time": date
 }
 ```
 
 ## Get (all)
 ```javascript
-path = /locations/:locationId/chats/:chatId/messages
+path = /message
 
-input = {}
+input = {
+  "receiverChatLocationId": number
+}
 
-output = 
-[
- {
-   "id": integer,
-  "userOriId": integer,
-  "message": string,
-  "date": date
- }
+output = [
+  {
+    "id": number,
+    "senderUserId": number,
+    "receiverChatLocationId": number,
+    "message": string,
+    "time": date
+   }
 ]
 ```
 
 ## Post
 ```javascript
-path = /locations/:locationId/chats/:chatId/messages
+path = /message
 
 input = {
-  "userOriId": integer,
+  "senderUserId": number,
+  "receiverChatLocationId": string,
   "message": string,
-  "date": date
+  "time": date
 }
 
-output = {}
+output = {
+  "id": number,
+  "senderUserId": number,
+  "receiverChatLocationId": string,
+  "message": string,
+  "time": date
+}
 ```
 
 ## Delete
 ```javascript
-path = /locations/:locationId/chats/:chatId/messages/:mesaggeId
+// No permitiremos borrar mensajes
+path = /message/:messageId
 
 input = {
   "id": integer
@@ -55,7 +66,8 @@ output = {}
 
 ## Patch
 ```javascript
-path = /locations/:locationId/chats/:chatId/messages
+// No permitiremos modificar mensajes
+path = /message/:messageId
 
 input = {
   "userOriId": integer
