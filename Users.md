@@ -16,7 +16,7 @@ output = {
   "birthDay": number,
   "birthMonth": number,
   "birthYear": number,
-  "gender": boolean
+  "gender": boolean,
   "mainEmail": string,
   "secondaryEmails": [ string ]
 }
@@ -41,7 +41,7 @@ output = [
     "birthDay": number,
     "birthMonth": number,
     "birthYear": number,
-    "gender": boolean
+    "gender": boolean,
     "mainEmail": string
   }
 ]
@@ -60,7 +60,7 @@ input = {
   "birthDay": number,
   "birthMonth": number,
   "birthYear": number,
-  "gender": boolean
+  "gender": boolean,
   "mainEmail": string
 }
 
@@ -85,7 +85,7 @@ output = {
   "birthDay": number,
   "birthMonth": number,
   "birthYear": number,
-  "gender": boolean
+  "gender": boolean,
   "mainEmail": string
 }
 ```
@@ -119,7 +119,7 @@ output = {
   "birthDay": number,
   "birthMonth": number,
   "birthYear": number,
-  "gender": boolean
+  "gender": boolean,
   "mainEmail": string
 }
 ```
@@ -154,7 +154,7 @@ output = {
   "birthDay": number,
   "birthMonth": number,
   "birthYear": number,
-  "gender": boolean
+  "gender": boolean,
   "mainEmail": string
 }
 ```
