@@ -55,7 +55,7 @@ output = {
   "numRooms": number,
   "availableRooms": number,
   "cost": number,
-  "images": [ image, image, ... ]
+  "images": [ image ]
   "services": [
     {
       "description": string,
