@@ -131,12 +131,7 @@ input = {
   "description": string,
   "restrictions": string,
   "cost": number,
-  "services": [
-    {
-      "description": string,
-      "iconRef": string
-    }
-  ]
+  "services": [ number ]
 }
 
 output = {}
@@ -151,12 +146,7 @@ input = {
   "description": string,
   "restrictions": string,
   "cost": number,
-  "services": [
-    {
-      "description": string,
-      "iconRef": string
-    }
-  ]
+  "services": [ number ]
 }
 
 output = {}
