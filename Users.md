@@ -90,7 +90,8 @@ output = {
   "birthMonth": number,
   "birthYear": number,
   "gender": boolean,
-  "mainEmail": string
+  "mainEmail": string,
+  "secondaryEmails": [ string ]
 }
 ```
 ## Put
@@ -126,7 +127,8 @@ output = {
   "birthMonth": number,
   "birthYear": number,
   "gender": boolean,
-  "mainEmail": string
+  "mainEmail": string,
+  "secondaryEmails": [ string ]
 }
 ```
 
@@ -155,6 +157,7 @@ output = {
   "userType": number, 
   "username": string,
   "password": string,
+  "name": string,
   "firstSurname": string,
   "secondSurname": string,
   "profileImage": image,
@@ -162,6 +165,7 @@ output = {
   "birthMonth": number,
   "birthYear": number,
   "gender": boolean,
-  "mainEmail": string
+  "mainEmail": string,
+  "secondaryEmails": [ string ]
 }
 ```
