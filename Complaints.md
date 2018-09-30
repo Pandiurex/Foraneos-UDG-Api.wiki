@@ -41,9 +41,12 @@ output = {
 
 ## Delete
 ```javascript
-path = /users/:userId
+path = /complaints
 
-input = {}
+input = {
+  "userId": number,
+  "locationId": number,
+}
 
 output = {
   "id": number,
