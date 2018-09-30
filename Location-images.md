@@ -18,7 +18,7 @@ output = {
 
 ## Delete
 ```javascript
-path = /users/:userId
+path = /locationImages/:locationImageId
 
 input = {}
 
