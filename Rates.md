@@ -1,21 +1,25 @@
 ## Get (one)
 ```javascript
-path = /locations/:locationId/rates/:rateId
+path = /rates/:rateId
 
-input = {}
+input = {
+
+}
 
 output = {
-  id:{integer},
-  commentTitle:{string},
-  usefulCounter:{integer},
-  locationId:{integer},
-  date:{date},
-  userId{integer},
-  servicesRate:{integer},
-  seucirtyRate:{integer},
-  localizationRate:{integer},
-  cost-Benefit:{integer},
-  comment:{string}
+  "id": number,
+  "userId": number,
+  "locationId": number,
+  "commentTitle": string,
+  "comment": string,
+  "date": date,
+  "servicesRate": number,
+  "securityRate": number,
+  "localizationRate": number,
+  "costBenefictRate": number,
+  "usefulCounter": number,
+  "userName": string
+  ""
 }
 ```
 
