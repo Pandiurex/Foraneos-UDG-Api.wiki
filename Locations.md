@@ -5,14 +5,14 @@ path = locations/:locationId
 input = {}
 
 output = {
-  id:{integer}
-  idUser:{integer},
-  coordenates:{integer},
-  street:{string},
-  col:{string},
-  numExt:{integer},
-  streetAcross1:{string},
-  streetAcross2:{string}
+  "id": integer,
+  "idUser": integer,
+  "coordenates": integer,
+  "street": string,
+  "col": string,
+  "numExt": integer,
+  "streetAcross1": string,
+  "streetAcross2":string
 }
 ```
 
@@ -23,14 +23,14 @@ path = /locations
 input = {}
 
 output = {
-  id:{integer},
-  userId:{integer},
-  coordenates:{integer},
-  street:{string},
-  col:{string},
-  numExt:{integer},
-  streetAcross1:{string},
-  streetAcross2:{string}
+  "id": integer,
+  "idUser": integer,
+  "coordenates": integer,
+  "street": string,
+  "col": string,
+  "numExt": integer,
+  "streetAcross1":{string},
+  "streetAcross2":{string}
 }
 ```
 
@@ -39,14 +39,14 @@ output = {
 path = /locations
 
 input = {
-  userId:{integer},
-  coordenates:{integer},
-  street:{string},
-  col:{string},
-  numExt:{integer},
-  streetAcross1:{string},
-  streetAcross2:{string},
-  tel:{integer}
+  "id": integer,
+  "idUser": integer,
+  "coordenates": integer,
+  "street": string,
+  "col": string,
+  "numExt": integer,
+  "streetAcross1":{string},
+  "streetAcross2":{string}
 }
 
 output = {}
