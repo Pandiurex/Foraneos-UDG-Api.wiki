@@ -14,9 +14,9 @@ output = {
   "firstSurname": string,
   "secondSurname": string,
   "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
   "birthYear": number,
+  "birthMonth": number,
+  "birthDay": number,
   "gender": boolean,
   "mainEmail": string,
   "secondaryEmails": [ 
@@ -45,9 +45,9 @@ output = [
     "firstSurname": string,
     "secondSurname": string,
     "profileImage": image,
-    "birthDay": number,
-    "birthMonth": number,
     "birthYear": number,
+    "birthMonth": number,
+    "birthDay": number,
     "gender": boolean,
     "mainEmail": string
   }
@@ -65,14 +65,35 @@ input = {
   "firstSurname": string,
   "secondSurname": string,
   "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
   "birthYear": number,
+  "birthMonth": number,
+  "birthDay": number,
   "gender": boolean,
   "mainEmail": string
 }
 
-output = {}
+output = {
+  "id": number,
+  "mainEmailId": number,
+  "userType": number, 
+  "username": string,
+  "password": string,
+  "name": string,
+  "firstSurname": string,
+  "secondSurname": string,
+  "profileImage": image,
+  "birthYear": number,
+  "birthMonth": number,
+  "birthDay": number,
+  "gender": boolean,
+  "mainEmail": string,
+  "secondaryEmails": [ 
+    {
+      "id": number,
+      "email": string
+    }
+  ]
+}
 ```
 
 ## Delete
@@ -91,9 +112,9 @@ output = {
   "firstSurname": string,
   "secondSurname": string,
   "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
   "birthYear": number,
+  "birthMonth": number,
+  "birthDay": number,
   "gender": boolean,
   "mainEmail": string,
   "secondaryEmails": [ 
@@ -117,9 +138,9 @@ input = {
   "firstSurname": string,
   "secondSurname": string,
   "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
   "birthYear": number,
+  "birthMonth": number,
+  "birthDay": number,
   "gender": boolean
 }
 
@@ -133,9 +154,9 @@ output = {
   "firstSurname": string,
   "secondSurname": string,
   "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
   "birthYear": number,
+  "birthMonth": number,
+  "birthDay": number,
   "gender": boolean,
   "mainEmail": string,
   "secondaryEmails": [ 
@@ -160,9 +181,9 @@ input = {
   "firstSurname": string,
   "secondSurname": string,
   "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
   "birthYear": number,
+  "birthMonth": number,
+  "birthDay": number,
   "gender": boolean
 }
 
@@ -176,9 +197,9 @@ output = {
   "firstSurname": string,
   "secondSurname": string,
   "profileImage": image,
-  "birthDay": number,
-  "birthMonth": number,
   "birthYear": number,
+  "birthMonth": number,
+  "birthDay": number,
   "gender": boolean,
   "mainEmail": string,
   "secondaryEmails": [ 
