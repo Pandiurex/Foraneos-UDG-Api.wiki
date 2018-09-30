@@ -7,6 +7,7 @@ input = {}
 output = {
   "id": number,
   "ownerUserId": number,
+  "ownerUserName": string,
   "active": boolean,
   "lattitude": number,
   "longitude": number,
@@ -23,13 +24,18 @@ output = {
   "restrictions": string,
   "cost": number,
   "numComplaints": number,
-  "images": [
-    "image": 
-  ]
+  "images": [ image ]
   "services": [
-    "description": string,
-    "iconRef": string
+    {
+      "description": string,
+      "iconRef": string
+    }
   ]
+  "averageRate": number,
+  "servicesRate": number,
+  "securityRate": number,
+  "localizationRate": number,
+  "costBenefictRate": number
 }
 ```
 
@@ -41,14 +47,22 @@ input = {}
 
 output = {
   "id": number,
+  "ownerUserId": number,
   "active": boolean,
+  "lattitude": number,
+  "longitude": number,
   "colony": string,
   "numRooms": number,
   "availableRooms": number,
-  "description": string,
-  "restrictions": string,
   "cost": number,
-  "numComplaints": number
+  "images": [ image, image, ... ]
+  "services": [
+    {
+      "description": string,
+      "iconRef": string
+    }
+  ],
+  "averageRate": number,
 }
 ```
 
@@ -57,6 +71,28 @@ output = {
 path = /locations
 
 input = {
+  "id": number,
+  "ownerUserId": number,
+  "lattitude": number,
+  "longitude": number,
+  "street": string,
+  "colony": string,
+  "postalCode": number,
+  "streetAcross1": string,
+  "streetAcross2":string,
+  "extNum": number,
+  "intNum": number,
+  "numRooms": number,
+  "description": string,
+  "restrictions": string,
+  "cost": number,
+  "images": [ image ]
+  "services": [
+    {
+      "description": string,
+      "iconRef": string
+    }
+  ]
 }
 
 output = {}
@@ -66,8 +102,45 @@ output = {}
 ```javascript
 path = /locations/:locationId
 
+input = {}
+
+output = {
+  "id": number,
+  "ownerUserId": number,
+  "active": boolean,
+  "lattitude": number,
+  "longitude": number,
+  "street": string,
+  "colony": string,
+  "postalCode": number,
+  "streetAcross1": string,
+  "streetAcross2":string,
+  "extNum": number,
+  "intNum": number,
+  "numRooms": number,
+  "availableRooms": number,
+  "description": string,
+  "restrictions": string,
+  "cost": number,
+  "numComplaints": number
+}
+```
+
+## Put
+```javascript
+path = /locations/:locationId
+
 input = {
-  id:{integer}
+  "numRooms": number,
+  "description": string,
+  "restrictions": string,
+  "cost": number,
+  "services": [
+    {
+      "description": string,
+      "iconRef": string
+    }
+  ]
 }
 
 output = {}
@@ -75,15 +148,19 @@ output = {}
 
 ## Patch
 ```javascript
-path = /locations
+path = /locations/:locationId
 
 input = {
-  coordenates:{integer},
-  street:{string},
-  col:{string},
-  numExt:{integer},
-  streetAcross1:{string},
-  streetAcross2:{string},
+  "numRooms": number,
+  "description": string,
+  "restrictions": string,
+  "cost": number,
+  "services": [
+    {
+      "description": string,
+      "iconRef": string
+    }
+  ]
 }
 
 output = {}
