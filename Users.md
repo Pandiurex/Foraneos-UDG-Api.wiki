@@ -32,7 +32,9 @@ output = {
 ```javascript
 path = /users
 
-input = {}
+input = {
+ "usersId: number"
+}
 
 output = [
   {
