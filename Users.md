@@ -86,13 +86,7 @@ output = {
   "birthMonth": number,
   "birthDay": number,
   "gender": boolean,
-  "mainEmail": string,
-  "secondaryEmails": [ 
-    {
-      "id": number,
-      "email": string
-    }
-  ]
+  "mainEmail": string
 }
 ```
 
