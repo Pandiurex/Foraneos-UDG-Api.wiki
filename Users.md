@@ -33,7 +33,7 @@ output = {
 path = /users
 
 input = {
- "usersId: number"
+ "usersId": number
 }
 
 output = [
