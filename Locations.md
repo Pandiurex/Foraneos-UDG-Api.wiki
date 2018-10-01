@@ -1,7 +1,6 @@
 ## Get (one)
 ```javascript
 path = locations/:locationId
-
 input = {}
 
 output = {
