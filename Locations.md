@@ -1,3 +1,37 @@
+## Get (all)
+```javascript
+path = /locations
+
+input = {}
+
+output = [
+  {
+    "id": number,
+    "ownerUserId": number,
+    "active": boolean,
+    "lattitude": number,
+    "longitude": number,
+    "colony": string,
+    "numRooms": number,
+    "availableRooms": number,
+    "cost": number,
+    "avgRate": number,
+    "avgServicesRate": number,
+    "avgSecurityRate": number,
+    "avgLocalizationRate": number,
+    "avgCostBenefictRate": number,
+    "image": image,
+    "services": [
+      {
+        "id": number,
+        "description": string,
+        "iconRef": string
+      }
+    ]
+  }
+]
+```
+
 ## Get (one)
 ```javascript
 path = locations/:locationId
@@ -45,40 +79,6 @@ output = {
 }
 ```
 
-## Get (all)
-```javascript
-path = /locations
-
-input = {}
-
-output = [
-  {
-    "id": number,
-    "ownerUserId": number,
-    "active": boolean,
-    "lattitude": number,
-    "longitude": number,
-    "colony": string,
-    "numRooms": number,
-    "availableRooms": number,
-    "cost": number,
-    "avgRate": number,
-    "avgServicesRate": number,
-    "avgSecurityRate": number,
-    "avgLocalizationRate": number,
-    "avgCostBenefictRate": number,
-    "image": image,
-    "services": [
-      {
-        "id": number,
-        "description": string,
-        "iconRef": string
-      }
-    ]
-  }
-]
-```
-
 ## Post
 ```javascript
 path = /locations
@@ -101,53 +101,6 @@ input = {
   "images": [ image ]
   "services": [ number ]
 }
-
-output = {
-  "id": number,
-  "ownerUserId": number,
-  "active": boolean,
-  "lattitude": number,
-  "longitude": number,
-  "street": string,
-  "colony": string,
-  "postalCode": number,
-  "streetAcross1": string,
-  "streetAcross2":string,
-  "extNum": number,
-  "intNum": number,
-  "numRooms": number,
-  "availableRooms": number,
-  "description": string,
-  "restrictions": string,
-  "cost": number,
-  "numComplaints": number,
-  "avgRate": number,
-  "avgServicesRate": number,
-  "avgSecurityRate": number,
-  "avgLocalizationRate": number,
-  "avgCostBenefictRate": number,
-  "ownerUserName": string,
-  "images": [ 
-    {
-      "id": number,
-      "image": image
-    }
-  ],
-  "services": [
-    {
-      "id": number,
-      "description": string,
-      "iconRef": string
-    }
-  ]
-}
-```
-
-## Delete
-```javascript
-path = /locations/:locationId
-
-input = {}
 
 output = {
   "id": number,
@@ -255,6 +208,53 @@ input = {
   "cost": number,
   "services": [ number ]
 }
+
+output = {
+  "id": number,
+  "ownerUserId": number,
+  "active": boolean,
+  "lattitude": number,
+  "longitude": number,
+  "street": string,
+  "colony": string,
+  "postalCode": number,
+  "streetAcross1": string,
+  "streetAcross2":string,
+  "extNum": number,
+  "intNum": number,
+  "numRooms": number,
+  "availableRooms": number,
+  "description": string,
+  "restrictions": string,
+  "cost": number,
+  "numComplaints": number,
+  "avgRate": number,
+  "avgServicesRate": number,
+  "avgSecurityRate": number,
+  "avgLocalizationRate": number,
+  "avgCostBenefictRate": number,
+  "ownerUserName": string,
+  "images": [ 
+    {
+      "id": number,
+      "image": image
+    }
+  ],
+  "services": [
+    {
+      "id": number,
+      "description": string,
+      "iconRef": string
+    }
+  ]
+}
+```
+
+## Delete
+```javascript
+path = /locations/:locationId
+
+input = {}
 
 output = {
   "id": number,
