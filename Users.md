@@ -123,7 +123,7 @@ output = {
 ```
 ## Put
 ```javascript
-put = /users/:usersId
+path = /users/:usersId
 
 input = {
   "mainEmailId": number,
