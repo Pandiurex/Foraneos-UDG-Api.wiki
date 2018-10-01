@@ -2,9 +2,7 @@
 ```javascript
 path = /emails
 
-input = {
-  "userId": number
-}
+input = {}
 
 output = [
   {
