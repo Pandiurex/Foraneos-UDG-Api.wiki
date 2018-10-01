@@ -125,8 +125,7 @@ put = /users/:userId
 
 input = {
   "mainEmailId": number,
-  "userType": number, 
-  "username": string,
+  "userType": number,
   "password": string,
   "name": string,
   "firstSurname": string,
@@ -168,8 +167,7 @@ path = /users/:userId
 
 input = {
   "mainEmailId": number,
-  "userType": number, 
-  "username": string,
+  "userType": number,
   "password": string,
   "name": string,
   "firstSurname": string,
