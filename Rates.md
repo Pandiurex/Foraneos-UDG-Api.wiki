@@ -128,7 +128,9 @@ output = {
 // No sabemos si ponerlo, ya que no se eliminaran los mensajes.
 path = /rates/:rateId
 
-input = {}
+input = {
+  "usefulCounter": number
+}
 
 output = {
   "id": number,
