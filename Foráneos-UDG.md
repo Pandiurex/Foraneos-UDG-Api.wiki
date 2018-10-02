@@ -39,7 +39,7 @@ Se realizará la búsqueda de los Centros Universitarios para mostrar los lugare
 ### Filtros en resultados:
 
 #### - Calificación.
-#### - Servicios (incluidos)
+#### - Servicios (incluidos).
 * Agua.
 * Gas.
 * Luz.
