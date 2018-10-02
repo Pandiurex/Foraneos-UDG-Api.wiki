@@ -42,7 +42,7 @@ output = {
 
 ## Put
 ```javascript
-path = /locations/:locationId/lives
+path = /locations/:locationId/lives/:livesId
 
 input = {
   "active": bool,
@@ -63,7 +63,7 @@ output = {
 
 ## Patch
 ```javascript
-path = /locations/:locationId/lives(:livesId
+path = /locations/:locationId/lives/:livesId
 
 input = {
   "active": bool,
