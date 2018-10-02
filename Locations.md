@@ -20,7 +20,7 @@ output = [
     "avgSecurityRate": number,
     "avgLocalizationRate": number,
     "avgCostBenefictRate": number,
-    "image": image,
+    "image": string,
     "services": [
       {
         "id": number,
@@ -66,7 +66,7 @@ output = {
   "images": [ 
     {
       "id": number,
-      "image": image,
+      "image": string,
       "description": string
     }
   ],
@@ -101,7 +101,7 @@ input = {
   "cost": number,
   "images": [  
     {
-      "image": image,
+      "image": string,
       "description": string
     }
   ],
@@ -136,7 +136,7 @@ output = {
   "images": [ 
     {
       "id": number,
-      "image": image,
+      "image": string,
       "description": string
     }
   ],
@@ -191,7 +191,7 @@ output = {
   "images": [ 
     {
       "id": number,
-      "image": image,
+      "image": string,
       "description": string
     }
   ],
@@ -245,7 +245,7 @@ output = {
   "images": [ 
     {
       "id": number,
-      "image": image,
+      "image": string,
       "description": string
     }
   ],
@@ -293,7 +293,7 @@ output = {
   "images": [ 
     {
       "id": number,
-      "image": image,
+      "image": string,
       "description": string
     }
   ],
