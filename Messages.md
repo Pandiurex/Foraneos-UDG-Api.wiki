@@ -1,6 +1,6 @@
 ## Get (all)
 ```javascript
-path = /messages
+path = /locations/:locationId/messages
 
 input = {
   "receiverChatLocationId": number
@@ -19,7 +19,7 @@ output = [
 
 ## Get (one)
 ```javascript
-path = /messages/:messageId
+path = /locations/:locationId/messages/:messageId
 
 input = {}
 
@@ -34,7 +34,7 @@ output = {
 
 ## Post
 ```javascript
-path = /messages
+path = /locations/:locationId/messages
 
 input = {
   "senderUserId": number,
