@@ -13,6 +13,21 @@ output = [
 ]
 ```
 
+## Get (one)
+```javascript
+path = /emails/:emailId
+
+input = {}
+
+output = [
+  {
+    "id": number,
+    "userId": number,
+    "email": string
+  }
+]
+```
+
 ## Post
 ```javascript
 path = /emails
@@ -21,19 +36,6 @@ input = {
   "userId": number,
   "email": string
 }
-
-output = {
-  "id": number,
-  "userId": number,
-  "email": string
-}
-```
-
-## Delete
-```javascript
-path = /emails/:emailId
-
-input = {}
 
 output = {
   "id": number,
@@ -64,6 +66,19 @@ put = /emails/:emailId
 input = {
   "email": string
 }
+
+output = {
+  "id": number,
+  "userId": number,
+  "email": string
+}
+```
+
+## Delete
+```javascript
+path = /emails/:emailId
+
+input = {}
 
 output = {
   "id": number,
