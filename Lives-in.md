@@ -1,11 +1,8 @@
 ## Get (all)
 ```javascript
-path = /livesIn
+path = /users/:userId/livesIn/:locationId
 
-input = {
-  "userId": number,
-  "locationId": number
-}
+input = {}
 
 output = [
   {
@@ -22,7 +19,7 @@ output = [
 
 ## Post
 ```javascript
-path = /livesIn
+path = /users/:userId/livesIn/
 
 input = {
   "userId": number,
