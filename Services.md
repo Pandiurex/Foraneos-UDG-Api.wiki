@@ -15,7 +15,7 @@ output = [
 
 ## Get (one)
 ```javascript
-path = /services/serviceId
+path = /services/:serviceId
 
 input = {}
 
