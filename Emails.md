@@ -13,21 +13,6 @@ output = [
 ]
 ```
 
-## Get (one)
-```javascript
-path = /emails/:emailId
-
-input = {}
-
-output = [
-  {
-    "id": number,
-    "userId": number,
-    "email": string
-  }
-]
-```
-
 ## Post
 ```javascript
 path = /emails
