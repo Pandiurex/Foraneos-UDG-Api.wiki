@@ -104,7 +104,7 @@ input = {
       "image": image,
       "description": string
     }
-  ]
+  ],
   "services": [ number ]
 }
 
