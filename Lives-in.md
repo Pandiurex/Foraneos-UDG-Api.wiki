@@ -1,6 +1,6 @@
 ## Get (all)
 ```javascript
-path = /users/:userId/livesIn/:locationId
+path = /users/:userId/livesIn
 
 input = {}
 
