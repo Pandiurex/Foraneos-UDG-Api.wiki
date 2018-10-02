@@ -8,9 +8,9 @@ output = [
   {
     "userId": number,
     "locationId": number,
-    "complainTypeId": number,
+    "complaintTypeId": number,
     "comment": string,
-    "complainDescription": string
+    "complaintDescription": string
   }
 ]
 ```
@@ -22,16 +22,16 @@ path = locations/:locationId/complaints
 input = {
   "userId": number,
   "locationId": number,
-  "complainTypeId": number,
+  "complaintTypeId": number,
   "comment": string
 }
 
 output = {
   "userId": number,
   "locationId": number,
-  "complainTypeId": number,
+  "complaintTypeId": number,
   "comment": string,
-  "complainDescription": string
+  "complaintDescription": string
 }
 ```
 
@@ -44,8 +44,8 @@ input = {}
 output = {
   "userId": number,
   "locationId": number,
-  "complainTypeId": number,
+  "complaintTypeId": number,
   "comment": string,
-  "complainDescription": string
+  "complaintDescription": string
 }
 ```
