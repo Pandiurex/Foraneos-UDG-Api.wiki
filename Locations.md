@@ -2,6 +2,7 @@
 ```javascript
 path = /locations
 
+
 input = {}
 
 output = [
