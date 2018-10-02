@@ -16,6 +16,4 @@
 * [Lives in](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Lives-in)
 * [Complaints](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Complaints)
 * [Complaint Types](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Complaint-types)
-* [Emails](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Emails)
 * [Services](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Services)
-* [Location Images](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Location-images)
