@@ -48,7 +48,8 @@ output = {
   "secondaryEmails": [ 
     {
       "id": number,
-      "email": string
+      "email": string,
+      "verified": bool
     }
   ]
 }
@@ -127,7 +128,8 @@ output = {
   "secondaryEmails": [ 
     {
       "id": number,
-      "email": string
+      "email": string,
+      "verified": bool
     }
   ]
 }
@@ -169,7 +171,8 @@ output = {
   "secondaryEmails": [ 
     {
       "id": number,
-      "email": string
+      "email": string,
+      "verified": bool
     }
   ]
 }
@@ -200,7 +203,8 @@ output = {
   "secondaryEmails": [ 
     {
       "id": number,
-      "email": string
+      "email": string,
+      "verified": bool
     }
   ]
 }
