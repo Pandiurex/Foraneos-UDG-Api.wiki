@@ -1,6 +1,6 @@
 ## Get (all)
 ```javascript
-path = /locations/:locationId/rates
+path = /rates
 input = {
   "locationdId": number
 }
@@ -25,7 +25,7 @@ output = [
 
 ## Get (one)
 ```javascript
-path = /locations/:locationId/rates/:rateId
+path = /rates/:rateId
 
 input = {}
 
@@ -47,7 +47,7 @@ output = {
 
 ## Post
 ```javascript
-path = /locations/:locationId/rates
+path = /rates
 
 input = {
   "userId": number,
@@ -60,6 +60,77 @@ input = {
   "localizationRate": number,
   "costBenefictRate": number
 }
+
+output = {
+  "id": number,
+  "userId": number,
+  "locationId": number,
+  "commentTitle": string,
+  "comment": string,
+  "date": date,
+  "servicesRate": number,
+  "securityRate": number,
+  "localizationRate": number,
+  "costBenefictRate": number,
+  "usefulCounter": number,
+  "userFullname": string
+}
+```
+
+## Put
+```javascript
+path = /rates/:rateId
+
+input = {
+  "usefulCounter": number
+}
+
+output = {
+  "id": number,
+  "userId": number,
+  "locationId": number,
+  "commentTitle": string,
+  "comment": string,
+  "date": date,
+  "servicesRate": number,
+  "securityRate": number,
+  "localizationRate": number,
+  "costBenefictRate": number,
+  "usefulCounter": number,
+  "userFullname": string
+}
+```
+
+## Patch
+```javascript
+path = /rates/:rateId
+
+input = {
+  "usefulCounter": number
+}
+
+output = {
+  "id": number,
+  "userId": number,
+  "locationId": number,
+  "commentTitle": string,
+  "comment": string,
+  "date": date,
+  "servicesRate": number,
+  "securityRate": number,
+  "localizationRate": number,
+  "costBenefictRate": number,
+  "usefulCounter": number,
+  "userFullname": string
+}
+```
+
+## Delete  
+```javascript
+// No sabemos si ponerlo, ya que no se eliminaran los mensajes.
+path = /rates/:rateId
+
+input = {}
 
 output = {
   "id": number,
