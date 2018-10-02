@@ -1,7 +1,9 @@
 ## Get (all)
 ```javascript
 path = /rates
-input = {}
+input = {
+  "locationdId": number
+}
 
 output = [
   {
@@ -128,9 +130,7 @@ output = {
 // No sabemos si ponerlo, ya que no se eliminaran los mensajes.
 path = /rates/:rateId
 
-input = {
-  "usefulCounter": number
-}
+input = {}
 
 output = {
   "id": number,
