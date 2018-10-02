@@ -2,7 +2,10 @@
 ```javascript
 path = /livesIn
 
-input = {}
+input = {
+  "userId": number,
+  "locationId": number
+}
 
 output = [
   {
