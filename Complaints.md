@@ -2,9 +2,7 @@
 ```javascript
 path = locations/:locationId/complaints
 
-input = {
-  "locationId": number
-}
+input = {}
 
 output = [
   {
@@ -43,10 +41,7 @@ output = {
 ```javascript
 path = locations/:locationId/complaints/:complaintsId
 
-input = {
-  "userId": number,
-  "locationId": number,
-}
+input = {}
 
 output = {
   "id": number,
