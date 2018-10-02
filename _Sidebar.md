@@ -3,6 +3,7 @@
 ## Project requirements:
 * [Foráneos UDG](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/For%C3%A1neos-UDG)
 * [Stages of Development](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/STAGES-OF-DEVELOPMENT)
+* [Functional Requirements](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Functional-Requirements)
 ## Database:
 * [Diagram](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Diagram-of-the-Database)
 * [Model](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Model)
