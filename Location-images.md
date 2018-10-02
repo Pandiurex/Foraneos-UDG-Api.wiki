@@ -4,14 +4,14 @@ path = /locationImages
 
 input = {
   "locationId": number,
-  "image": image
+  "image": image,
   "description": string
 }
 
 output = {
-  "id": number
+  "id": number,
   "locationId": number,
-  "image": image
+  "image": image,
   "description": string
 }
 ```
@@ -23,9 +23,9 @@ path = /locationImages/:locationImageId
 input = {}
 
 output = {
-  "id": number
+  "id": number,
   "locationId": number,
-  "image": image
+  "image": image,
   "description": string
 }
 ```
