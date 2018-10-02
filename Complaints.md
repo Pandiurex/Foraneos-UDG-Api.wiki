@@ -6,7 +6,6 @@ input = {}
 
 output = [
   {
-    "id": number,
     "userId": number,
     "locationId": number,
     "complainTypeId": number,
@@ -28,7 +27,6 @@ input = {
 }
 
 output = {
-  "id": number,
   "userId": number,
   "locationId": number,
   "complainTypeId": number,
@@ -39,12 +37,11 @@ output = {
 
 ## Delete
 ```javascript
-path = locations/:locationId/complaints/:complaintsId
+path = locations/:locationId/complaints/:userId
 
 input = {}
 
 output = {
-  "id": number,
   "userId": number,
   "locationId": number,
   "complainTypeId": number,
