@@ -1,9 +1,7 @@
 ## Get (all)
 ```javascript
 path = /locations/:locationId/rates
-input = {
-  "locationdId": number
-}
+input = {}
 
 output = [
   {
