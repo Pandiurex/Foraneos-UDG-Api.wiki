@@ -77,7 +77,7 @@ output = {
 
 ## Delete  
 ```javascript
-path = /rates/:rateId
+path = /locations/:locationId/rates/:rateId
 
 input = {}
 
