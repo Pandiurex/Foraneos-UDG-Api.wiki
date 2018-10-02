@@ -30,3 +30,35 @@
 * Actualizar: el sistema permite editar los diferentes registros de una publicación seleccionada.
 * Listar publicaciones: El sistema permite buscar y listar las diferentes publicaciones registradas en la base de datos y mostrarlo en pantalla.
 * Eliminar publicación: El sistema permite eliminar las diferentes publicaciones de cada proveedor.
+
+### BÚSQUEDA BÁSICA.
+Especificar Centro universitario.
+
+Se realizará la búsqueda de los Centros Universitarios para mostrar los lugares que estén en renta más próximos a ellos, en un rango de 3 km a la redonda.
+
+### Filtros en resultados:
+
+#### - Calificación.
+#### - Servicios (incluidos)
+* Agua.
+* Gas.
+* Luz.
+* Muebles (sillon, sala de estar, recamara, escritorio,silla).
+* Internet(Wi-fi, cable).
+* Lavadora.
+* Cocina o sala común.
+* Entretenimiento(Televisión, Cable, videojuegos).
+* Baño comunitario o personal.
+* //Comentarios adicionales?   CNBC.
+
+#### -Precio.
+* Ordenar de mayor a menor.
+* Ordenar de menor a mayor.
+* Mayor que x precio.
+* Menor que x precio.
+* Distancia.
+* Restricciones/Permisos.
+* Mascotas.
+* Fiestas.
+* Visitas.
+* Ruido.
