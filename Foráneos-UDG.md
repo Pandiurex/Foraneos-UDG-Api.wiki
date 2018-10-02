@@ -62,3 +62,10 @@ Se realizará la búsqueda de los Centros Universitarios para mostrar los lugare
 * Fiestas.
 * Visitas.
 * Ruido.
+
+#### -Distancia.
+#### -Restricciones/Permisos.
+* Mascotas.
+* Fiestas.
+* Visitas.
+* Ruido.
