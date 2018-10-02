@@ -1,5 +1,7 @@
 ## Home:
 * [Home](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki)
+## Project requirements:
+* [Foráneos UDG](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/For%C3%A1neos-UDG)
 ## List of all the Endpoints:
 * [Users](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Users)
 * [Locations](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Locations)
