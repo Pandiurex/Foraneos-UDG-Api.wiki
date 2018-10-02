@@ -14,6 +14,7 @@
 * [Rates](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Rates)
 * [Messages](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Messages)
 * [Lives in](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Lives-in)
+* [Lives](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Lives)
 * [Complaints](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Complaints)
 * [Complaint Types](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Complaint-types)
 * [Services](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Services)
