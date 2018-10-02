@@ -8,6 +8,7 @@ output = [
   {
     "id": number,
     "mainEmailId": number,
+    "active": bool,
     "userType": number, 
     "username": string,
     "password": string,
@@ -33,6 +34,7 @@ input = {}
 output = {
   "id": number,
   "mainEmailId": number,
+  "active": bool,
   "userType": number, 
   "username": string,
   "password": string,
@@ -77,6 +79,7 @@ input = {
 output = {
   "id": number,
   "mainEmailId": number,
+  "active": bool,
   "userType": number, 
   "username": string,
   "password": string,
@@ -113,6 +116,7 @@ input = {
 output = {
   "id": number,
   "mainEmailId": number,
+  "active": bool,
   "userType": number, 
   "username": string,
   "password": string,
@@ -156,6 +160,7 @@ input = {
 output = {
   "id": number,
   "mainEmailId": number,
+  "active": bool,
   "userType": number, 
   "username": string,
   "password": string,
@@ -188,6 +193,7 @@ input = {}
 output = {
   "id": number,
   "mainEmailId": number,
+  "active": bool,
   "userType": number, 
   "username": string,
   "password": string,
