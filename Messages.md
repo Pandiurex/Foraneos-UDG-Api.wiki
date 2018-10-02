@@ -2,7 +2,9 @@
 ```javascript
 path = /messages
 
-input = {}
+input = {
+  "receiverChatLocationId": number
+}
 
 output = [
   {
@@ -83,7 +85,9 @@ output = {}
 // No permitiremos borrar mensajes.
 path = /messages/:messageId
 
-input = {}
+input = {
+  "id": integer
+}
 
 output = {}
 ```
