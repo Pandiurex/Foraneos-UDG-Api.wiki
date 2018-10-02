@@ -51,15 +51,3 @@ output = {
   "time": date
 }
 ```
-
-## Delete
-```javascript
-// No permitiremos borrar mensajes.
-path = /messages/:messageId
-
-input = {
-  "id": integer
-}
-
-output = {}
-```
