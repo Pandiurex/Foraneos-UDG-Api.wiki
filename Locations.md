@@ -11,6 +11,7 @@ output = [
     "active": boolean,
     "lattitude": number,
     "longitude": number,
+    "street": string,
     "colony": string,
     "numRooms": number,
     "availableRooms": number,
