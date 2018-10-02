@@ -2,15 +2,13 @@
 ```javascript
 path = /locations/:locationId/messages
 
-input = {
-  "receiverChatLocationId": number
-}
+input = {}
 
 output = [
   {
     "id": number,
     "senderUserId": number,
-    "receiverChatLocationId": number,
+    "locationId": number,
     "message": string,
     "time": date
    }
@@ -26,7 +24,7 @@ input = {}
 output = {
   "id": number,
   "senderUserId": number,
-  "receiverChatLocationId": string,
+  "locationId": string,
   "message": string,
   "time": date
 }
@@ -38,7 +36,7 @@ path = /locations/:locationId/messages
 
 input = {
   "senderUserId": number,
-  "receiverChatLocationId": string,
+  "locationId": string,
   "message": string,
   "time": date
 }
