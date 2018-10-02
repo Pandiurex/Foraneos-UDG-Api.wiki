@@ -1,25 +1,8 @@
-## Get (one)
-```javascript
-path = /message/:messageId
-
-input = {}
-
-output = {
-  "id": number,
-  "senderUserId": number,
-  "receiverChatLocationId": string,
-  "message": string,
-  "time": date
-}
-```
-
 ## Get (all)
 ```javascript
-path = /message
+path = /messages
 
-input = {
-  "receiverChatLocationId": number
-}
+input = {}
 
 output = [
   {
@@ -32,9 +15,24 @@ output = [
 ]
 ```
 
+## Get (one)
+```javascript
+path = /messages/:messageId
+
+input = {}
+
+output = {
+  "id": number,
+  "senderUserId": number,
+  "receiverChatLocationId": string,
+  "message": string,
+  "time": date
+}
+```
+
 ## Post
 ```javascript
-path = /message
+path = /messages
 
 input = {
   "senderUserId": number,
@@ -52,13 +50,15 @@ output = {
 }
 ```
 
-## Delete
+## Put
 ```javascript
-// No permitiremos borrar mensajes
-path = /message/:messageId
+// No permitiremos modificar mensajes.
+path = /messages/:messageId
 
 input = {
-  "id": integer
+  "userOriId": integer
+  "message": string
+  "date": date
 }
 
 output = {}
@@ -66,14 +66,24 @@ output = {}
 
 ## Patch
 ```javascript
-// No permitiremos modificar mensajes
-path = /message/:messageId
+// No permitiremos modificar mensajes.
+path = /messages/:messageId
 
 input = {
   "userOriId": integer
   "message": string
   "date": date
 }
+
+output = {}
+```
+
+## Delete
+```javascript
+// No permitiremos borrar mensajes.
+path = /messages/:messageId
+
+input = {}
 
 output = {}
 ```
