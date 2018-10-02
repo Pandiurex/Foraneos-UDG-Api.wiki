@@ -1,6 +1,6 @@
 ## Get (all)
 ```javascript
-path = /complaints
+path = locations/:locationId/complaints
 
 input = {
   "locationId": number
@@ -20,7 +20,7 @@ output = [
 
 ## Post
 ```javascript
-path = /complaints
+path = locations/:locationId/complaints
 
 input = {
   "userId": number,
@@ -41,7 +41,7 @@ output = {
 
 ## Delete
 ```javascript
-path = /complaints/:complaintsId
+path = locations/:locationId/complaints/:complaintsId
 
 input = {
   "userId": number,
