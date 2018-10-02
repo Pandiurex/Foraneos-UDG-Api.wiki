@@ -10,7 +10,7 @@
 * MAPA.
 * PERFIL DE USUARIO. 
 
-###REQUERIMIENTOS.
+### REQUERIMIENTOS.
 * Tipos de usuario: Inquilino y dueño.
 * La página debe tener una pantalla de login para que inicie sesión un cliente, un proveedor o el administrador.
 * El sistema debe permitir al administrador gestionar las publicaciones de los vendedor para eliminar o editar publicaciones falsas o proveedores con baja reputación.
