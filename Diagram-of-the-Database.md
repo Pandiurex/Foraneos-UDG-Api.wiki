@@ -1,1 +1,1 @@
-New
+![Diagram of the Database](https://github.com/AlfredoCU/Prueba-Git/blob/master/Diagram.png)
