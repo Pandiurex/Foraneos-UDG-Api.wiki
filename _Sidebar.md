@@ -5,6 +5,7 @@
 * [Stages of Development](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/STAGES-OF-DEVELOPMENT)
 ## Database:
 * [Diagram](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Diagram-of-the-Database)
+* [Model](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Model)
 ## List of all the Endpoints:
 * [Users](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Users)
 * [Locations](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Locations)
