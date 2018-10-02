@@ -9,6 +9,7 @@ output = [
     "id": number,
     "senderUserId": number,
     "locationId": number,
+    "viewed": bool,
     "message": string,
     "time": date
    }
@@ -25,6 +26,7 @@ output = {
   "id": number,
   "senderUserId": number,
   "locationId": string,
+  "viewed": bool,
   "message": string,
   "time": date
 }
@@ -44,7 +46,8 @@ input = {
 output = {
   "id": number,
   "senderUserId": number,
-  "receiverChatLocationId": string,
+  "locationId": string,
+  "viewed": bool,
   "message": string,
   "time": date
 }
