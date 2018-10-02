@@ -52,34 +52,6 @@ output = {
 }
 ```
 
-## Put
-```javascript
-// No permitiremos modificar mensajes.
-path = /messages/:messageId
-
-input = {
-  "userOriId": integer
-  "message": string
-  "date": date
-}
-
-output = {}
-```
-
-## Patch
-```javascript
-// No permitiremos modificar mensajes.
-path = /messages/:messageId
-
-input = {
-  "userOriId": integer
-  "message": string
-  "date": date
-}
-
-output = {}
-```
-
 ## Delete
 ```javascript
 // No permitiremos borrar mensajes.
