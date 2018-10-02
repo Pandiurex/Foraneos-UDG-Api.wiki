@@ -6,6 +6,7 @@
 ## Database:
 * [Diagram](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Diagram-of-the-Database)
 * [Model](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Model)
+* [Database](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Databases)
 ## List of all the Endpoints:
 * [Users](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Users)
 * [Locations](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Locations)
