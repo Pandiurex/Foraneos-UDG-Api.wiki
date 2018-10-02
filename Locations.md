@@ -66,7 +66,8 @@ output = {
   "images": [ 
     {
       "id": number,
-      "image": image
+      "image": image,
+      "description": string
     }
   ],
   "services": [
@@ -98,7 +99,12 @@ input = {
   "description": string,
   "restrictions": string,
   "cost": number,
-  "images": [ image ]
+  "images": [  
+    {
+      "image": image,
+      "description": string
+    }
+  ]
   "services": [ number ]
 }
 
@@ -130,7 +136,8 @@ output = {
   "images": [ 
     {
       "id": number,
-      "image": image
+      "image": image,
+      "description": string
     }
   ],
   "services": [
@@ -184,7 +191,8 @@ output = {
   "images": [ 
     {
       "id": number,
-      "image": image
+      "image": image,
+      "description": string
     }
   ],
   "services": [
@@ -237,7 +245,8 @@ output = {
   "images": [ 
     {
       "id": number,
-      "image": image
+      "image": image,
+      "description": string
     }
   ],
   "services": [
@@ -284,7 +293,8 @@ output = {
   "images": [ 
     {
       "id": number,
-      "image": image
+      "image": image,
+      "description": string
     }
   ],
   "services": [
