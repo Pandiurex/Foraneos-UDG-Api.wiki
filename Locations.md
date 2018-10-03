@@ -34,7 +34,7 @@ output = [
 
 ## Get (one)
 ```javascript
-path = locations/:locationId
+path = /locations/:locationId
 
 input = {}
 
