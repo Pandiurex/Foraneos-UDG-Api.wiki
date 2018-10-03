@@ -1,5 +1,3 @@
-## Home:
-* [Foráneos UDG](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki)
 ## Project requirements:
 * [Foráneos UDG](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/For%C3%A1neos-UDG)
 * [Stages of Development](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/STAGES-OF-DEVELOPMENT)
