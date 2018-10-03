@@ -12,7 +12,10 @@ output = [
     "active": bool,
     "startDate": date,
     "endDate": date,
-    "rated": bool
+    "rated": bool,
+    "userFullname": string,
+    "locationStreet": string,
+    "locationExtNum": string
   }
 ]
 ```
@@ -36,7 +39,10 @@ output = {
   "active": bool,
   "startDate": date,
   "endDate": date,
-  "rated": bool
+  "rated": bool,
+  "userFullname": string,
+  "locationStreet": string,
+  "locationExtNum": string
 }
 ```
 
@@ -57,7 +63,10 @@ output = {
   "active": bool,
   "startDate": date,
   "endDate": date,
-  "rated": bool
+  "rated": bool,
+  "userFullname": string,
+  "locationStreet": string,
+  "locationExtNum": string
 }
 ```
 
@@ -78,6 +87,9 @@ output = {
   "active": bool,
   "startDate": date,
   "endDate": date,
-  "rated": bool
+  "rated": bool,
+  "userFullname": string,
+  "locationStreet": string,
+  "locationExtNum": string
 }
 ```
