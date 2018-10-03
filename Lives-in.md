@@ -51,7 +51,6 @@ path = /users/:userId/livesIn/:livesInId
 
 input = {
   "active": bool,
-  "startDate": date,
   "endDate": date
 }
 
@@ -75,7 +74,6 @@ path = /users/:userId/livesIn/:livesInId
 
 input = {
   "active": bool,
-  "startDate": date,
   "endDate": date
 }
 
