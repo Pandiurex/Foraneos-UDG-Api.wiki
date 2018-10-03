@@ -9,8 +9,8 @@
 * [Diagram](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Diagram-of-the-Database)
 * [Model](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Model)
 ## List of all the Endpoints:
-* [Complaint Types](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Complaint-types)
 * [Complaints](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Complaints)
+* [Complaint Types](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Complaint-types)
 * [Lives in](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Lives-in)
 * [Lives](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Lives)
 * [Locations](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Locations)
