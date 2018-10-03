@@ -10,7 +10,10 @@ output = [
     "locationId": number,
     "complaintTypeId": number,
     "comment": string,
-    "complaintDescription": string
+    "complaintDescription": string,
+    "userFullname": string,
+    "locationStreet": string,
+    "locationExtNum": string
   }
 ]
 ```
@@ -31,7 +34,10 @@ output = {
   "locationId": number,
   "complaintTypeId": number,
   "comment": string,
-  "complaintDescription": string
+  "complaintDescription": string,
+  "userFullname": string,
+  "locationStreet": string,
+  "locationExtNum": string
 }
 ```
 
@@ -46,6 +52,9 @@ output = {
   "locationId": number,
   "complaintTypeId": number,
   "comment": string,
-  "complaintDescription": string
+  "complaintDescription": string,
+  "userFullname": string,
+  "locationStreet": string,
+  "locationExtNum": string
 }
 ```
