@@ -1,5 +1,5 @@
 ## Project requirements:
-* [Foráneos UDG](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Requirements)
+* [Requirements](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Requirements)
 * [Stages of Development](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/STAGES-OF-DEVELOPMENT)
 * [Functional Requirements](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Functional-Requirements)
 * [Non Functional Requirements](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Non-Functional-Requirements)
