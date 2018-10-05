@@ -11,7 +11,7 @@ output = [
     "locationId": number,
     "viewed": bool,
     "message": string,
-    "time": date
+    "time": date (YYYY-MM-DD HH:MM:SS)
    }
 ]
 ```
@@ -28,7 +28,7 @@ output = {
   "locationId": string,
   "viewed": bool,
   "message": string,
-  "time": date
+  "time": date (YYYY-MM-DD HH:MM:SS)
 }
 ```
 
@@ -40,7 +40,7 @@ input = {
   "senderUserId": number,
   "locationId": string,
   "message": string,
-  "time": date
+  "time": date (YYYY-MM-DD HH:MM:SS)
 }
 
 output = {
@@ -49,6 +49,6 @@ output = {
   "locationId": string,
   "viewed": bool,
   "message": string,
-  "time": date
+  "time": date (YYYY-MM-DD HH:MM:SS)
 }
 ```
