@@ -25,7 +25,7 @@ input = {}
 output = {
   "id": number,
   "senderUserId": number,
-  "locationId": string,
+  "locationId": number,
   "viewed": bool,
   "message": string,
   "time": date // (YYYY-MM-DD HH:MM:SS)
@@ -38,7 +38,7 @@ path = /locations/:locationId/messages
 
 input = {
   "senderUserId": number,
-  "locationId": string,
+  "locationId": number,
   "message": string,
   "time": date // (YYYY-MM-DD HH:MM:SS)
 }
@@ -46,7 +46,7 @@ input = {
 output = {
   "id": number,
   "senderUserId": number,
-  "locationId": string,
+  "locationId": number,
   "viewed": bool,
   "message": string,
   "time": date // (YYYY-MM-DD HH:MM:SS)
