@@ -159,8 +159,7 @@ input = {
   "numRooms": number,
   "description": string,
   "restrictions": string,
-  "cost": number,
-  "services": [ number ]
+  "cost": number
 }
 
 output = {
@@ -213,8 +212,7 @@ input = {
   "numRooms": number,
   "description": string,
   "restrictions": string,
-  "cost": number,
-  "services": [ number ]
+  "cost": number
 }
 
 output = {
