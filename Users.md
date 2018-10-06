@@ -100,14 +100,7 @@ input = {
   "secondSurname": string,
   "profileImage": string,
   "birthdate": string,
-  "gender": boolean,
-  "secondaryEmails": [ 
-    {
-      "id": number,
-      "email": string,
-      "verified": bool
-    }
-  ]
+  "gender": boolean
 }
 
 output = {
@@ -147,14 +140,7 @@ input = {
   "secondSurname": string,
   "profileImage": string,
   "birthdate": string,
-  "gender": boolean,
-  "secondaryEmails": [ 
-    {
-      "id": number,
-      "email": string,
-      "verified": bool
-    }
-  ]
+  "gender": boolean
 }
 
 output = {
