@@ -11,10 +11,12 @@
 ## List of all the Endpoints:
 * [Complaints](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Complaints)
 * [Complaint Types](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Complaint-types)
+* [Emails](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Emails)
 * [Lives in](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Lives-in)
 * [Lives](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Lives)
 * [Locations](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Locations)
 * [Location Images](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Location_images)
+* [Location-Service](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Location_service)
 * [Messages](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Messages)
 * [Rates](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Rates)
 * [Services](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Services)
