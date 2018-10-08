@@ -1,1 +1,1 @@
-![Diagram of the Database](https://github.com/AlfredoCU/Prueba-Git/blob/master/Diagram.png)
+![Diagram of the Database](https://github.com/AlfredoCU/Prueba-Git/blob/master/DB.png)
