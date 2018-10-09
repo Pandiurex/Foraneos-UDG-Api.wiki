@@ -21,3 +21,5 @@
 * [Rates](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Rates)
 * [Services](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Services)
 * [Users](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Users)
+## Postman Collection
+* [Collection](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Postman-collections)
