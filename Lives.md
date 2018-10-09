@@ -45,7 +45,6 @@ path = /locations/:locationId/lives/:livesId
 
 input = {
   "active": bool,
-  "startDate": date,
   "endDate": date
 }
 
@@ -66,7 +65,6 @@ path = /locations/:locationId/lives/:livesId
 
 input = {
   "active": bool,
-  "startDate": date,
   "endDate": date
 }
 
