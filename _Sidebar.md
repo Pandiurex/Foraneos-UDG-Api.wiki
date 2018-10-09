@@ -15,7 +15,7 @@
 * [Lives in](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Lives-in)
 * [Lives](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Lives)
 * [Locations](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Locations)
-* [Location Images](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Location_images)
+* [Location Images](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Location-images)
 * [Location Service](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Location-service)
 * [Messages](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Messages)
 * [Rates](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Rates)
