@@ -23,3 +23,4 @@
 * [Users](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Users)
 ## Postman Collection
 * [Collection](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Postman-collections)
+* [Environment](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Postman-environment)
