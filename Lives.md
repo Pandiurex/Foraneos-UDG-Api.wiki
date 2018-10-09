@@ -24,7 +24,6 @@ path = /locations/:locationId/lives
 input = {
   "userId": number,
   "locationId": number, 
-  "active": bool,
   "startDate": date,
   "endDate": date
 }
