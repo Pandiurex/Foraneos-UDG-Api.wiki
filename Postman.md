@@ -1,1 +1,0 @@
-* [Postaman Collection](https://drive.google.com/drive/folders/1j_QBGKA-4V69Zx0yRxWfXnmN7Uio4idi?usp=sharing)
