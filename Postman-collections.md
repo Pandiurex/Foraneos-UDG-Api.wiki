@@ -452,7 +452,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations?services=[1,2,3]&orderBy=cost&orderSense=ASC&limitOffset=0&limitCount=10",
+							"raw": "{{domain}}/locations?",
 							"host": [
 								"{{domain}}"
 							],
@@ -461,29 +461,28 @@
 							],
 							"query": [
 								{
-									"key": "services",
-									"value": "[1,2,3]",
-									"description": "Services that have the location"
-								},
-								{
 									"key": "orderBy",
 									"value": "cost",
-									"description": "Can be 'cost', 'avgRate', 'avgServicesRate', 'avgSecurityRate', 'avgLocalizationRate', 'avgCostBenefictRate'"
+									"description": "Can be 'cost', 'avgRate', 'avgServicesRate', 'avgSecurityRate', 'avgLocalizationRate', 'avgCostBenefictRate'",
+									"disabled": true
 								},
 								{
 									"key": "orderSense",
-									"value": "ASC",
-									"description": "Can be 'ASC', 'DESC'"
+									"value": "DESC",
+									"description": "Can be 'ASC', 'DESC'",
+									"disabled": true
 								},
 								{
 									"key": "limitOffset",
 									"value": "0",
-									"description": "Number to start the count"
+									"description": "Number to start the count",
+									"disabled": true
 								},
 								{
 									"key": "limitCount",
 									"value": "10",
-									"description": "Number of elements"
+									"description": "Number of elements",
+									"disabled": true
 								}
 							]
 						}
@@ -595,55 +594,8 @@
 			]
 		},
 		{
-			"name": "Messages",
+			"name": "Rates",
 			"item": [
-				{
-					"name": "get",
-					"request": {
-						"method": "GET",
-						"header": [],
-						"body": {
-							"mode": "raw",
-							"raw": ""
-						},
-						"url": {
-							"raw": "{{domain}}/locations/1/messages/1",
-							"host": [
-								"{{domain}}"
-							],
-							"path": [
-								"locations",
-								"1",
-								"messages",
-								"1"
-							]
-						}
-					},
-					"response": []
-				},
-				{
-					"name": "getAll",
-					"request": {
-						"method": "GET",
-						"header": [],
-						"body": {
-							"mode": "raw",
-							"raw": ""
-						},
-						"url": {
-							"raw": "{{domain}}/locations/1/messages",
-							"host": [
-								"{{domain}}"
-							],
-							"path": [
-								"locations",
-								"1",
-								"messages"
-							]
-						}
-					},
-					"response": []
-				},
 				{
 					"name": "post",
 					"request": {
@@ -656,27 +608,22 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n  \"senderUserId\": 1,\n  \"locationId\": 1,\n  \"message\": \"message1\",\n  \"time\": \"2000-1-1 1:1:1\"\n}"
+							"raw": "{\n\t\"userId\": 1,\n\t\"locationId\": 1,\n\t\"commentTitle\": \"commentTitle\",\n\t\"comment\": \"comment\",\n\t\"date\": \"2000-1-1\",\n\t\"servicesRate\": 5,\n\t\"securityRate\": 5,\n\t\"localizationRate\": 5,\n\t\"costBenefictRate\": 5\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/messages",
+							"raw": "{{domain}}/locations/1/rates",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"locations",
 								"1",
-								"messages"
+								"rates"
 							]
 						}
 					},
 					"response": []
-				}
-			]
-		},
-		{
-			"name": "Rates",
-			"item": [
+				},
 				{
 					"name": "get",
 					"request": {
@@ -725,34 +672,6 @@
 					"response": []
 				},
 				{
-					"name": "post",
-					"request": {
-						"method": "POST",
-						"header": [
-							{
-								"key": "Content-Type",
-								"value": "application/json"
-							}
-						],
-						"body": {
-							"mode": "raw",
-							"raw": "{\n\t\"userId\": 1,\n\t\"locationId\": 1,\n\t\"commentTitle\": \"commentTitle\",\n\t\"comment\": \"comment\",\n\t\"date\": \"2000-1-1\",\n\t\"servicesRate\": 5,\n\t\"securityRate\": 5,\n\t\"localizationRate\": 5,\n\t\"costBenefictRate\": 5\n}"
-						},
-						"url": {
-							"raw": "{{domain}}/locations/1/rates",
-							"host": [
-								"{{domain}}"
-							],
-							"path": [
-								"locations",
-								"1",
-								"rates"
-							]
-						}
-					},
-					"response": []
-				},
-				{
 					"name": "delete",
 					"request": {
 						"method": "DELETE",
@@ -762,7 +681,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/rates/51",
+							"raw": "{{domain}}/locations/1/rates/1",
 							"host": [
 								"{{domain}}"
 							],
@@ -770,7 +689,7 @@
 								"locations",
 								"1",
 								"rates",
-								"51"
+								"1"
 							]
 						}
 					},
@@ -947,6 +866,86 @@
 							"path": [
 								"users",
 								"51"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Messages",
+			"item": [
+				{
+					"name": "get",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{domain}}/locations/1/messages/1",
+							"host": [
+								"{{domain}}"
+							],
+							"path": [
+								"locations",
+								"1",
+								"messages",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getAll",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{domain}}/locations/1/messages",
+							"host": [
+								"{{domain}}"
+							],
+							"path": [
+								"locations",
+								"1",
+								"messages"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "post",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"senderUserId\": 1,\n  \"locationId\": 1,\n  \"message\": \"message1\",\n  \"time\": \"2000-1-1 1:1:1\"\n}"
+						},
+						"url": {
+							"raw": "{{domain}}/locations/1/messages",
+							"host": [
+								"{{domain}}"
+							],
+							"path": [
+								"locations",
+								"1",
+								"messages"
 							]
 						}
 					},
