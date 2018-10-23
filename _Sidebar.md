@@ -7,7 +7,7 @@
 * [Non Functional Requirements](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Non-Functional-Requirements)
 ## Database:
 * [Diagram](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Diagram-of-the-Database)
-* [Model](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Model)
+* [Script](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Model)
 ## List of all the Endpoints:
 * [Complaints](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Complaints)
 * [Complaint Types](https://github.com/Pandiurex/Foraneos-UDG-Api/wiki/Complaint-types)
