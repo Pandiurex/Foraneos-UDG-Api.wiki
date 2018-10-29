@@ -952,6 +952,161 @@
 					"response": []
 				}
 			]
+		},
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "confirmEmail",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "?hash&emailId",
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								},
+								{
+									"key": "emailId",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{domain}}/auth/login?username=username1&password=PassWord1",
+							"host": [
+								"{{domain}}"
+							],
+							"path": [
+								"auth",
+								"login"
+							],
+							"query": [
+								{
+									"key": "username",
+									"value": "username1"
+								},
+								{
+									"key": "password",
+									"value": "PassWord1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "logout",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{domain}}/auth/logout?hash=",
+							"host": [
+								"{{domain}}"
+							],
+							"path": [
+								"auth",
+								"logout"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "reqPassRecovery",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{domain}}/auth/reqPasswordRecovery?username=username1",
+							"host": [
+								"{{domain}}"
+							],
+							"path": [
+								"auth",
+								"reqPasswordRecovery"
+							],
+							"query": [
+								{
+									"key": "username",
+									"value": "username1"
+								},
+								{
+									"key": "email",
+									"value": null,
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "passRecovery",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{domain}}/auth/passwordRecovery?hash=&password=newPassword1",
+							"host": [
+								"{{domain}}"
+							],
+							"path": [
+								"auth",
+								"passwordRecovery"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								},
+								{
+									"key": "password",
+									"value": "newPassword1"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
 		}
 	],
 	"event": [
