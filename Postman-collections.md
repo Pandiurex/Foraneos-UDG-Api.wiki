@@ -19,12 +19,18 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/complaintTypes",
+							"raw": "{{domain}}/complaintTypes?hash=",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"complaintTypes"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -45,7 +51,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/complaints",
+							"raw": "{{domain}}/locations/1/complaints?hash=",
 							"host": [
 								"{{domain}}"
 							],
@@ -53,6 +59,12 @@
 								"locations",
 								"1",
 								"complaints"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -70,10 +82,10 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n\t\"userId\": 10,\n\t\"locationId\": 1,\n\t\"complaintTypeId\": 1,\n\t\"comment\": \"comment1\"\n}"
+							"raw": "{\n\t\"userId\": 1,\n\t\"locationId\": 1,\n\t\"complaintTypeId\": 1,\n\t\"comment\": \"comment1\"\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/complaints",
+							"raw": "{{domain}}/locations/1/complaints?hash=",
 							"host": [
 								"{{domain}}"
 							],
@@ -81,6 +93,12 @@
 								"locations",
 								"1",
 								"complaints"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -96,7 +114,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/complaints/10",
+							"raw": "{{domain}}/locations/1/complaints/2?hash=",
 							"host": [
 								"{{domain}}"
 							],
@@ -104,7 +122,13 @@
 								"locations",
 								"1",
 								"complaints",
-								"10"
+								"2"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -127,15 +151,21 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n\t\"userId\": 1,\n\t\"email\": \"main1@email2.com\"\n}"
+							"raw": "{\n\t\"userId\": 1,\n\t\"email\": \"another@email.com\"\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/email",
+							"raw": "{{domain}}/email?hash=",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"email"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -151,13 +181,19 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/email/51",
+							"raw": "{{domain}}/email/1?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"email",
-								"51"
+								"1"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": null
+								}
 							]
 						}
 					},
@@ -178,14 +214,20 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/5/lives",
+							"raw": "{{domain}}/locations/1/lives?hash=",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"locations",
-								"5",
+								"1",
 								"lives"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -206,7 +248,7 @@
 							"raw": "{\n  \"userId\": 28,\n  \"locationId\": 5, \n  \"startDate\": \"2005-5-5\",\n  \"endDate\": \"2006-5-5\"\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locations/5/lives",
+							"raw": "{{domain}}/locations/5/lives?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -214,6 +256,12 @@
 								"locations",
 								"5",
 								"lives"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -234,7 +282,7 @@
 							"raw": "{\n  \"active\": 1,\n  \"endDate\": \"2007-5-5\"\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locations/5/lives/51",
+							"raw": "{{domain}}/locations/5/lives/51?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -243,6 +291,12 @@
 								"5",
 								"lives",
 								"51"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -263,7 +317,7 @@
 							"raw": "{\n  \"endDate\": \"2008-5-5\"\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locations/5/lives/28",
+							"raw": "{{domain}}/locations/5/lives/28?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -272,6 +326,12 @@
 								"5",
 								"lives",
 								"28"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -292,7 +352,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/users/1/livesIn",
+							"raw": "{{domain}}/users/1/livesIn?hash=",
 							"host": [
 								"{{domain}}"
 							],
@@ -300,6 +360,12 @@
 								"users",
 								"1",
 								"livesIn"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -325,12 +391,18 @@
 							"raw": "{\n  \"locationId\": 1,\n  \"image\": \"newImage1\",\n  \"description\": \"newImageDescription\"\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locationImage",
+							"raw": "{{domain}}/locationImage?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"locationImage"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -346,13 +418,19 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locationImage/101",
+							"raw": "{{domain}}/locationImage/101?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"locationImage",
 								"101"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -378,7 +456,7 @@
 							"raw": "{\n  \"locationId\": 1,\n  \"serviceId\": 10\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/locationService",
+							"raw": "{{domain}}/locations/1/locationService?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -386,6 +464,12 @@
 								"locations",
 								"1",
 								"locationService"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -401,7 +485,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/locationService/10",
+							"raw": "{{domain}}/locations/1/locationService/10?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -410,6 +494,12 @@
 								"1",
 								"locationService",
 								"10"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -430,13 +520,19 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1",
+							"raw": "{{domain}}/locations/1?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"locations",
 								"1"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": null
+								}
 							]
 						}
 					},
@@ -452,7 +548,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations?",
+							"raw": "{{domain}}/locations?orderBy=cost&orderSense=ASC&limitOffset=0&limitCount=10&hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -463,26 +559,26 @@
 								{
 									"key": "orderBy",
 									"value": "cost",
-									"description": "Can be 'cost', 'avgRate', 'avgServicesRate', 'avgSecurityRate', 'avgLocalizationRate', 'avgCostBenefictRate'",
-									"disabled": true
+									"description": "Can be 'cost', 'avgRate', 'avgServicesRate', 'avgSecurityRate', 'avgLocalizationRate', 'avgCostBenefictRate'"
 								},
 								{
 									"key": "orderSense",
-									"value": "DESC",
-									"description": "Can be 'ASC', 'DESC'",
-									"disabled": true
+									"value": "ASC",
+									"description": "Can be 'ASC', 'DESC'"
 								},
 								{
 									"key": "limitOffset",
 									"value": "0",
-									"description": "Number to start the count",
-									"disabled": true
+									"description": "Number to start the count"
 								},
 								{
 									"key": "limitCount",
 									"value": "10",
-									"description": "Number of elements",
-									"disabled": true
+									"description": "Number of elements"
+								},
+								{
+									"key": "hash",
+									"value": null
 								}
 							]
 						}
@@ -504,12 +600,18 @@
 							"raw": "{\n  \"ownerUserId\": 4,\n  \"lattitude\": 11.11,\n  \"longitude\": 11.11,\n  \"street\": \"streetx\",\n  \"colony\": \"colonyx\",\n  \"postalCode\": 44512,\n  \"streetAcross1\": \"streetAcrossOne\",\n  \"streetAcross2\": \"streetAcrossTwo\",\n  \"extNum\": 1,\n  \"intNum\": 1,\n  \"numRooms\": 2,\n  \"description\": \"description1\",\n  \"restrictions\": \"restrictions1\",\n  \"cost\": 21.48\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locations",
+							"raw": "{{domain}}/locations?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"locations"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -530,13 +632,19 @@
 							"raw": "{\n  \"postalCode\": 11111,\n  \"numRooms\": 4,\n  \"description\": \"another description\",\n  \"restrictions\": \"another restriction\",\n  \"cost\": 2000.00\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locations/51",
+							"raw": "{{domain}}/locations/51?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"locations",
 								"51"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -557,13 +665,19 @@
 							"raw": "{\n  \"description\": \"another another description\"\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locations/51",
+							"raw": "{{domain}}/locations/51?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"locations",
 								"51"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -579,13 +693,19 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/51",
+							"raw": "{{domain}}/locations/51?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"locations",
 								"51"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -611,7 +731,7 @@
 							"raw": "{\n\t\"userId\": 1,\n\t\"locationId\": 1,\n\t\"commentTitle\": \"commentTitle\",\n\t\"comment\": \"comment\",\n\t\"date\": \"2000-1-1\",\n\t\"servicesRate\": 5,\n\t\"securityRate\": 5,\n\t\"localizationRate\": 5,\n\t\"costBenefictRate\": 5\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/rates",
+							"raw": "{{domain}}/locations/1/rates?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -619,6 +739,12 @@
 								"locations",
 								"1",
 								"rates"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -634,7 +760,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/rates/1",
+							"raw": "{{domain}}/locations/1/rates/1?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -643,6 +769,12 @@
 								"1",
 								"rates",
 								"1"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -658,7 +790,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/rates",
+							"raw": "{{domain}}/locations/1/rates?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -666,6 +798,12 @@
 								"locations",
 								"1",
 								"rates"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -681,7 +819,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/rates/1",
+							"raw": "{{domain}}/locations/1/rates/1?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -690,6 +828,12 @@
 								"1",
 								"rates",
 								"1"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -710,12 +854,18 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/services",
+							"raw": "{{domain}}/services?hash=",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"services"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -736,13 +886,19 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/users/1",
+							"raw": "{{domain}}/users/1?hash=",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"users",
 								"1"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -758,12 +914,18 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/users",
+							"raw": "{{domain}}/users?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"users"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": null
+								}
 							]
 						}
 					},
@@ -781,15 +943,21 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"userType\": 1,\n    \"username\": \"NewUsername\",\n    \"password\": \"Password1\",\n    \"name\": \"Foraneo\",\n    \"firstSurname\": \"fSurname\",\n    \"secondSurname\": \"sSurname\",\n    \"profileImage\": \"sSurname1\",\n    \"birthdate\": \"2001-1-5\",\n    \"gender\": 1,\n    \"mainEmail\": \"newMain@email.com\"\n}"
+							"raw": "{\n    \"userType\": 1,\n    \"username\": \"NewUsername\",\n    \"password\": \"Password1\",\n    \"name\": \"Foraneo\",\n    \"firstSurname\": \"fSurname\",\n    \"secondSurname\": \"sSurname\",\n    \"profileImage\": \"sSurname1\",\n    \"birthdate\": \"2001-1-5\",\n    \"gender\": 1,\n    \"mainEmail\": \"main@email.com\"\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/users",
+							"raw": "{{domain}}/users?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"users"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -810,13 +978,19 @@
 							"raw": "{\n    \"name\": \"Another Foraneo\"\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/users/51",
+							"raw": "{{domain}}/users/51?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"users",
 								"51"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -837,13 +1011,19 @@
 							"raw": "{\n    \"name\": \"Don Foraneo\"\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/users/51",
+							"raw": "{{domain}}/users/51?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"users",
 								"51"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -859,13 +1039,19 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/users/51",
+							"raw": "{{domain}}/users/3?hash",
 							"host": [
 								"{{domain}}"
 							],
 							"path": [
 								"users",
-								"51"
+								"3"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": null
+								}
 							]
 						}
 					},
@@ -886,7 +1072,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/messages/1",
+							"raw": "{{domain}}/locations/1/messages/1?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -895,6 +1081,12 @@
 								"1",
 								"messages",
 								"1"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": null
+								}
 							]
 						}
 					},
@@ -910,7 +1102,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/messages",
+							"raw": "{{domain}}/locations/1/messages?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -918,6 +1110,12 @@
 								"locations",
 								"1",
 								"messages"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": null
+								}
 							]
 						}
 					},
@@ -938,7 +1136,7 @@
 							"raw": "{\n  \"senderUserId\": 1,\n  \"locationId\": 1,\n  \"message\": \"message1\",\n  \"time\": \"2000-1-1 1:1:1\"\n}"
 						},
 						"url": {
-							"raw": "{{domain}}/locations/1/messages",
+							"raw": "{{domain}}/locations/1/messages?hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -946,6 +1144,12 @@
 								"locations",
 								"1",
 								"messages"
+							],
+							"query": [
+								{
+									"key": "hash",
+									"value": ""
+								}
 							]
 						}
 					},
@@ -966,7 +1170,14 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "?hash&emailId",
+							"raw": "{{domain}}/auth/confirmEmail?hash=&emailId=",
+							"host": [
+								"{{domain}}"
+							],
+							"path": [
+								"auth",
+								"confirmEmail"
+							],
 							"query": [
 								{
 									"key": "hash",
@@ -991,7 +1202,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/auth/login?username=username1&password=PassWord1",
+							"raw": "{{domain}}/auth/login?username=Username1&password=PassWord1&hash",
 							"host": [
 								"{{domain}}"
 							],
@@ -1002,11 +1213,15 @@
 							"query": [
 								{
 									"key": "username",
-									"value": "username1"
+									"value": "Username1"
 								},
 								{
 									"key": "password",
 									"value": "PassWord1"
+								},
+								{
+									"key": "hash",
+									"value": null
 								}
 							]
 						}
@@ -1051,7 +1266,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/auth/reqPasswordRecovery?username=username1",
+							"raw": "{{domain}}/auth/reqPasswordRecovery?email=",
 							"host": [
 								"{{domain}}"
 							],
@@ -1061,13 +1276,8 @@
 							],
 							"query": [
 								{
-									"key": "username",
-									"value": "username1"
-								},
-								{
 									"key": "email",
-									"value": null,
-									"disabled": true
+									"value": ""
 								}
 							]
 						}
@@ -1084,7 +1294,7 @@
 							"raw": ""
 						},
 						"url": {
-							"raw": "{{domain}}/auth/passwordRecovery?hash=&password=newPassword1",
+							"raw": "{{domain}}/auth/passwordRecovery?hash=&password=",
 							"host": [
 								"{{domain}}"
 							],
@@ -1099,7 +1309,7 @@
 								},
 								{
 									"key": "password",
-									"value": "newPassword1"
+									"value": ""
 								}
 							]
 						}
